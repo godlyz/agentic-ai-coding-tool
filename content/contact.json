@@ -1,0 +1,52 @@
+{
+  "title": "Contact Agentic AI Coding Tool",
+  "description": "Write to the owner of Agentic AI Coding Tool: report a stale or wrong fact, suggest a tool to verify, ask about sponsorship or a privacy request, through the form on this page.",
+  "h1": "Contact",
+  "heroText": "This site is run by its owner, and the owner reads every message that comes through the form below. Tell us what you saw and, where it applies, what you expected instead — that is all a correction needs.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "kinds",
+      "title": "What people write about",
+      "body": "Most messages fall into one of these. Whichever yours is, include the tool's name and a link to the page you saw, so the check can start from the same place you did.",
+      "items": [
+        {
+          "title": "A correction",
+          "body": "A price, quota or capability on this site no longer matches the tool's own page. Include the tool, the row in question, and the link to the official page that differs."
+        },
+        {
+          "title": "A tool to verify",
+          "body": "An agentic coding tool missing from the comparison. Include its name, what it does and its site — nothing is listed before it has been verified."
+        },
+        {
+          "title": "Sponsorship",
+          "body": "Paid placement questions. Note that sponsored entries, when accepted, are labelled, never reordered, and never enter the comparer's result order as anything other than a verified row."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Questions about data, or a request to delete a message you sent. See the privacy policy for what the site keeps, and include the address or name the message was sent under."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this site cannot help with",
+      "body": "This site compares coding tools; it does not make one. It cannot debug a tool you installed, write code for your project, or speak for any vendor — messages meant for a tool's own support go to that vendor. It also does not endorse products or publish guest reviews. A reply usually comes within a few days; a correction that changes a published figure is applied with a new checked date on the row."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+ "collection": "tools",
+ "observedAt": "2026-12-27T13:41:42.670Z",
+ "recordCount": 10,
+ "records": [
+  {
+   "name": "Agentic Code",
+   "fields": {
+    "type": "set of instruction files for coding agents that read AGENTS.md",
+    "description": "systematic, test-first workflows with quality gates",
+    "license": "MIT",
+    "requirement": "Node.js 22 or later",
+    "quick-start-command": "npx agentic-code my-project",
+    "small-changes": "one change that follows existing patterns; the agent implements and verifies it directly",
+    "medium-changes": "agent writes a design doc, checks it with you, then writes a work plan before implementing",
+    "large-changes": "a product requirements document comes before the design",
+    "compatible-tools": "tools that read a repository-level AGENTS.md, such as Cursor, Codex CLI, and Gemini CLI",
+    "guidance-languages": "language-agnostic, with extra references for TypeScript",
+    "scope-behavior": "agent records what you want and what you ruled out, then keeps to both",
+    "verification-behavior": "before finishing, the agent runs the repository's own tests and checks",
+    "skills-command": "npx agentic-code skills",
+    "built-on": "AGENTS.md specification",
+    "github-stars": "52",
+    "github-forks": "4"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "Claude Code",
+   "fields": {
+    "type": "agentic AI coding tool",
+    "configuration-practices": "users employ the broadest range of configuration mechanisms among the tools studied"
+   },
+   "sourceUrl": "https://arxiv.org/abs/2602.14690"
+  },
+  {
+   "name": ".agents",
+   "fields": {
+    "name": ".agents"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": ".github/ assets",
+   "fields": {
+    "name": ".github/ assets"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "bin",
+   "fields": {
+    "name": "bin"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": ".gitignore",
+   "fields": {
+    "name": ".gitignore"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "AGENTS.md",
+   "fields": {
+    "name": "AGENTS.md"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "LICENSE",
+   "fields": {
+    "name": "LICENSE"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "README.md",
+   "fields": {
+    "name": "README.md"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "package.json",
+   "fields": {
+    "name": "package.json"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  }
+ ]
+}

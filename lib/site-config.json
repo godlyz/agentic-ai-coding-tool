@@ -1,0 +1,833 @@
+{
+  "title": "Agentic AI Coding Tool — Compare AI Coding Tools, Verified Monthly",
+  "description": "Compare agentic AI coding tools side by side: pricing, quotas, models and platforms. Every fact sourced and dated, re-verified every month.",
+  "brandName": "Agentic AI Coding Tool",
+  "domain": "agentic-ai-coding-tool.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Agentic AI Coding Tool — Compare AI Coding Tools, Verified Monthly",
+    "description": "Compare agentic AI coding tools side by side: verified pricing, usage quotas, model support and integrations, every fact linked to its source and re-checked monthly. Free, no account.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Compare",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "e3df79f4df3c080b0ddb18535bb3ec4d7e198ff368d8de88de8acf505e9db8ef",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:8cb5e2f23e1d3bcada8655cf08c632a26d9efcb17c253d4ac6520336b027ce6c",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Agentic AI Coding Tool",
+    "description": "Write to the owner of Agentic AI Coding Tool: report a stale or wrong fact, suggest a tool to verify, ask about sponsorship or a privacy request, through the form on this page.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "2568a6166bfcd473c56bb360ca81688b59d9e53c47be4dee19ff27b2bca399bb",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:7177ee7df48f493b26dbb4993adbfa6db79392fa5631b9d0d8949c2c4db47914",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy — Agentic AI Coding Tool",
+    "description": "How Agentic AI Coding Tool handles the small amount of data it receives: form messages, basic logs and cookies. No account and no code is collected.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1f6815509aa477b475a5934afb4eaf51381f4ca2e5759c22e552a9c08bd4ae6d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:5b5edb1ae730dbaf1f9d83acfd5545812cc78f5e399b8f497a197654e1b6ff35",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use — Agentic AI Coding Tool",
+    "description": "The terms for using Agentic AI Coding Tool: an independent comparison site for AI coding agents. Content is informational and vendor details carry their observation date.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8c5331f3f5469858a55123bd21f862d3f7e7063fc8e7c67d77e89c56ed83527f",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:66d569aba1175dbd6a329762ae2e8996db9a19575bf7ea8c74e654141deda402",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy — Agentic AI Coding Tool",
+    "description": "Which cookies Agentic AI Coding Tool sets, why, and how to refuse them. No advertising cookies and no cross-site tracking.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy — Agentic AI Coding Tool",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "078d4dd46a6b6c33736701481838a60b09641be98c0fa343a5fbd538da4685d4",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f839073be2ef6c24af3cfe4d310bf06993017ec2f49cec16c2208bbdff4bf5af",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  }
+],
+  "nav": [
+  {
+    "label": "Compare",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#0e2226",
+  "surface": "#173237",
+  "text": "#eaf2f0",
+  "accent": "#e8b44c",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "A ledger spread: one full-width instrument (the comparer) on",
+  "navigationModel": "Two-entry header (Compare, Contact); everything else lives i",
+  "heroComposition": "One compact slab-serif H1 line directly under the header; th",
+  "radiusFamily": "One 10px radius on panels and controls, 6px on chips and sma",
+  "buttonGeometry": "Flat single fills, no gradient or glow: solid gold primary w",
+  "surfaceTreatment": "Panels are one tone step from the ground (surface fill, no b",
+  "backgroundTexture": "None — the deep petrol ground is flat; the ledger rhythm com",
+  "dataDisplay": "Tables are the site's core object: ledger-style with a 2px g",
+  "iconLanguage": "No icon set: marks are drawn as small strokes (the check ins",
+  "sectionSequence": [
+    "comparer-tool-with-live-table",
+    "short-answer",
+    "what-the-comparer-covers",
+    "static-ranked-list",
+    "how-to-start",
+    "faq"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "Filtered rows fade and settle in 150ms, final state immediat",
+    "The checked-date chip presses slightly darker on hover",
+    "All motion rests instantly under prefers-reduced-motion"
+  ],
+  "typeScale": 1.5,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#0e2226",
+    "surface": "#173237",
+    "text": "#eaf2f0",
+    "accent": "#e8b44c",
+    "secondary": "#57bfa9",
+    "gradient": {
+      "angle": 195,
+      "from": "#28342b",
+      "to": "#4f4e31"
+    },
+    "font": "'Hanken Grotesk', system-ui, sans-serif",
+    "headingFont": "'Zilla Slab', Georgia, serif"
+  },
+  "variantDefaults": {
+    "hero": "One compact H1 line, sentence case, no eyebrow, no badge, no",
+    "dataDisplay": "Tables are the site's core object: ledger-style with a 2px g"
+  },
+  "aestheticDirection": "gold-stamp petrol ledger",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.25
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 0.9,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Numbers you can check.",
+    "lede": "Verified pricing, quotas and models for today's agentic coding tools, side by side and re-checked every month."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact slab-serif H1 line, left-aligned, nothing betwee",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "full-width ledger card: search row on top, live verified tab",
+        "source": "comparer",
+        "capability": "comparer-dataset-query"
+      },
+      {
+        "type": "prose",
+        "source": "answer",
+        "emphasis": "lead"
+      },
+      {
+        "type": "cards",
+        "variant": "three plain cards of what the comparer covers, no icons",
+        "source": "comparer"
+      },
+      {
+        "type": "table",
+        "source": "ranked-list",
+        "mobilePresentation": "cards"
+      },
+      {
+        "type": "prose",
+        "source": "start"
+      },
+      {
+        "type": "faq",
+        "source": "faq"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "form",
+              "variant": "the site's own contact form (data-shipsite-contact) with its",
+              "span": 7,
+              "capability": "contact-form-send",
+              "children": [
+                {
+                  "type": "input",
+                  "label": "Your name",
+                  "name": "name",
+                  "placeholder": "Optional",
+                  "inputType": "text"
+                },
+                {
+                  "type": "input",
+                  "label": "Your email",
+                  "name": "email",
+                  "placeholder": "you@example.com",
+                  "required": true,
+                  "inputType": "email"
+                },
+                {
+                  "type": "select",
+                  "label": "What is this about",
+                  "name": "kind",
+                  "required": true,
+                  "options": [
+                    "[object Object]",
+                    "[object Object]",
+                    "[object Object]",
+                    "[object Object]"
+                  ]
+                },
+                {
+                  "type": "textarea",
+                  "label": "Your message",
+                  "name": "message",
+                  "placeholder": "Which tool row, and what changed",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "type": "prose",
+              "source": "kinds",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "limits"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "what-we-do-not-collect"
+        },
+        {
+          "type": "prose",
+          "source": "what-we-receive"
+        },
+        {
+          "type": "prose",
+          "source": "sharing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "independence"
+        },
+        {
+          "type": "prose",
+          "source": "information-only"
+        },
+        {
+          "type": "prose",
+          "source": "acceptable-use"
+        },
+        {
+          "type": "prose",
+          "source": "no-warranty"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "table",
+          "source": "which-cookies",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "source": "controlling-cookies"
+        },
+        {
+          "type": "prose",
+          "source": "third-parties"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact slab-serif H1 line, left-aligned, nothing betwee",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "full-width ledger card: search row on top, live verified tab",
+          "source": "comparer",
+          "capability": "comparer-dataset-query"
+        },
+        {
+          "type": "prose",
+          "source": "answer",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "three plain cards of what the comparer covers, no icons",
+          "source": "comparer"
+        },
+        {
+          "type": "table",
+          "source": "ranked-list",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "source": "start"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "comparer-dataset-query",
+    "title": "Side-by-side comparer",
+    "summary": "Searches and filters the verified comparison table in the visitor's browser over the static dataset; rows keep their source links and checked dates.",
+    "operation": "dataset-query",
+    "params": {
+      "source": "ranked-list",
+      "pageSize": 25,
+      "searchColumns": [
+        "0",
+        "1"
+      ],
+      "statusFilter": true
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The search never leaves the visitor's browser; nothing is uploaded or logged.",
+    "inputs": [
+      {
+        "id": "query",
+        "kind": "text",
+        "label": "Search tools"
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "table",
+        "label": "Matching tools"
+      }
+    ],
+    "states": {
+      "idle": "Search field with placeholder 'Search a tool, a price, a platform'; the full ver",
+      "working": "not applicable — filtering is instant client-side",
+      "success": "The matching rows re-render in place with their gold checked-date chips; a quiet",
+      "error": "not applicable — a query that matches nothing shows an honest 'No tool matches — try a shorter search' line, never an em",
+      "empty": "Before any input the full table is already shown; no placeholder result area"
+    },
+    "validation": [
+      {
+        "id": "query-length",
+        "rule": "at most 80 characters",
+        "message": "Searches are limited to 80 characters."
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 2048,
+      "notes": "runs entirely in the visitor's browser over the static dataset; no server call"
+    },
+    "telemetry": [
+      "task-start",
+      "task-complete"
+    ]
+  },
+  {
+    "id": "contact-form-send",
+    "title": "Message the owner",
+    "summary": "Sends the contact form's message to the owner through the site's contact form.",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "strip-html"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Messages go to the owner only and are kept only as long as needed to answer.",
+    "inputs": [
+      {
+        "id": "name",
+        "kind": "text",
+        "label": "Your name"
+      },
+      {
+        "id": "email",
+        "kind": "text",
+        "label": "Your email",
+        "required": true
+      },
+      {
+        "id": "kind",
+        "kind": "select",
+        "label": "What is this about",
+        "required": true,
+        "options": [
+          {
+            "value": "correction",
+            "label": "A stale or wrong fact"
+          },
+          {
+            "value": "tool",
+            "label": "A tool to verify"
+          },
+          {
+            "value": "sponsorship",
+            "label": "Sponsorship"
+          },
+          {
+            "value": "privacy",
+            "label": "A privacy request"
+          }
+        ]
+      },
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "required": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Status line"
+      }
+    ],
+    "states": {
+      "idle": "Empty fields with the kind select pre-set to 'A stale or wrong fact'",
+      "working": "Send button shows 'Sending…' and does not re-submit",
+      "success": "A status line under the form confirms the message was sent",
+      "error": "A status line names what failed and asks the visitor to try again",
+      "empty": "Before sending, the form's own field hints are the only guidance"
+    },
+    "validation": [
+      {
+        "id": "email-format",
+        "rule": "must be a valid email address",
+        "message": "Add a valid email address so the owner can reply."
+      },
+      {
+        "id": "message-length",
+        "rule": "10 to 4000 characters",
+        "message": "Write between 10 and 4000 characters."
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 20000,
+      "notes": "HTML is stripped from the message before delivery"
+    },
+    "telemetry": [
+      "task-complete"
+    ]
+  }
+],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["dataset-query"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "4116c15142111cd629eae84421ad43670e0238d874f5458e3473d5ddd6988bb3",
+  "assetPlan": [
+  {
+    "path": "/images/entities/devin-pricing.svg",
+    "subject": "Devin",
+    "purpose": "",
+    "alt": "Devin",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "devin-pricing",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/oppydev-download.svg",
+    "subject": "OppyDev",
+    "purpose": "",
+    "alt": "OppyDev",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "oppydev-download",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/gama-harness-repo.svg",
+    "subject": "GAMA Harness (GAMACODE)",
+    "purpose": "",
+    "alt": "GAMA Harness (GAMACODE)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "gama-harness-repo",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/little-monkey-repo.svg",
+    "subject": "Little Monkey",
+    "purpose": "",
+    "alt": "Little Monkey",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "little-monkey-repo",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/robota-repo.svg",
+    "subject": "Robota",
+    "purpose": "",
+    "alt": "Robota",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "robota-repo",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cookies-essential.svg",
+    "subject": "Essential",
+    "purpose": "",
+    "alt": "Essential",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cookies-essential",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cookies-analytics.svg",
+    "subject": "Anonymous measurement",
+    "purpose": "",
+    "alt": "Anonymous measurement",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cookies-analytics",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#0E2226;--surface:#173237;--surface-alt:#2A4A50;--text:#EAF2F0;--text-quiet:#B9CECB;--accent:#E8B44C;--on-accent:#231A02;--secondary:#57BFA9;--line:#2A4A50;--edge:#5E868C;--edge-hover:#7AA6AC;--radius:10px;--radius-small:6px;--verified-chip:inset 0 0 0 1px rgba(232,180,76,.55)} a{color:var(--secondary)}a:hover{text-decoration-thickness:2px}.ss-quiet:active{color:var(--text);text-decoration-thickness:2px}input,select{background:var(--background);border:2px solid var(--edge);border-radius:var(--radius-small);color:var(--text)}input:hover,select:hover{border-color:var(--edge-hover)}input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-color:var(--accent)}.verified-chip{display:inline-flex;align-items:center;gap:.4em;background:var(--accent);color:var(--on-accent);border-radius:var(--radius-small);padding:.15em .6em;font-size:13px;font-weight:600}.src{font-size:13.5px}table{border-collapse:collapse}th{text-align:left;font-family:var(--font-heading);border-bottom:2px solid var(--accent)}td{padding:.6rem .9rem;border-bottom:1px solid var(--line)}td.tool{overflow-wrap:anywhere}.table-wrap{overflow-x:auto}@media (max-width:600px){td.tool{white-space:normal}table{min-width:0}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "comparer-dataset-query",
+    "contact-form-send"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Compare tools",
+        "href": "/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Agentic AI Coding Tool is an independent site run by its owner and is not affiliated with or endorsed by any tool vendor. Vendor facts carry the date each row was checked; pricing changes often, so check the vendor's own page before you pay."
+}

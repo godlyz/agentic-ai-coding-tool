@@ -1,0 +1,263 @@
+{
+  "title": "Agentic AI Coding Tool — Compare AI Coding Tools, Verified Monthly",
+  "description": "Compare agentic AI coding tools side by side: verified pricing, usage quotas, model support and integrations, every fact linked to its source and re-checked monthly. Free, no account.",
+  "h1": "Agentic AI Coding Tool",
+  "heroText": "Pick an AI coding agent with numbers you can check. Agentic AI Coding Tool puts verified pricing, usage quotas and integration details for today's agentic coding tools side by side — every figure links to its official source and shows the date it was last confirmed. The comparison runs in your browser: free, no account, nothing to install.",
+  "ctas": [
+    {
+      "label": "Compare the tools now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Report a stale fact",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What this comparison actually covers",
+      "body": "An agentic AI coding tool is software that plans a coding task, edits files, runs commands and works with your git repository across many steps, not one autocomplete line at a time. The category moves fast: prices change, quotas change, and a snapshot from six months ago can point you at a plan that no longer exists. So this site keeps one job: a neutral, verifiable, side-by-side comparison, where each fact carries its own checked date. It is an independent site run by its owner. It does not build or sell a coding agent, does not take sponsorships that reorder results, and states what it cannot confirm instead of guessing. When a fact on the page goes out of date, [tell us what to re-check](/contact/) and the row is corrected with a new checked date."
+    },
+    {
+      "id": "comparer",
+      "title": "How the comparison works",
+      "body": "The comparer on this page shows each tool against the same fields, in the same order, so the differences you see are real differences rather than marketing phrasing. Read a row top to bottom and you know what a tool costs, what its limits are and where it runs — enough to shortlist before you read any vendor's own page.",
+      "items": [
+        {
+          "title": "Coding agent pricing",
+          "body": "The published price per tier, in the vendor's own currency and period, with the free tier named where one exists."
+        },
+        {
+          "title": "Usage quotas",
+          "body": "What a plan's allowance covers and what throttles it: session limits, model access tiers and paid overage."
+        },
+        {
+          "title": "Model support",
+          "body": "Which model providers the tool serves on each plan, from budget models to frontier ones."
+        },
+        {
+          "title": "IDE integration",
+          "body": "Whether the agent works inside your editor or IDE, as a desktop app, or only in the terminal as a terminal based coding agent."
+        },
+        {
+          "title": "MCP support",
+          "body": "Whether the agent connects to external tools and data through the Model Context Protocol, so your own servers and notes reach it."
+        },
+        {
+          "title": "Git integration",
+          "body": "Which git providers the tool talks to, and whether custom or self hosted git remotes are supported."
+        },
+        {
+          "title": "Open source coding agents",
+          "body": "Open source coding agents and self hosted options are marked as such, with the repository where the code lives."
+        }
+      ]
+    },
+    {
+      "id": "ranked-list",
+      "title": "Verified this month",
+      "body": "The rows below were confirmed against each tool's own pages on 27 December 2026. Every row links its source. This is the seed of the full directory: the launch build ships with the entries the research could verify, rather than padding itself with tools nobody has checked.",
+      "table": {
+        "caption": "Agentic AI coding tools, facts as verified on 27 December 2026",
+        "columns": [
+          "Tool",
+          "What it is",
+          "Pricing",
+          "Quotas and models",
+          "Where it runs"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Devin",
+              "Cloud agent with desktop app and browser surface",
+              "Free $0; Pro $20/mo; Max $200/mo; Teams $80/mo for up to 100 members",
+              "Free tier has a light quota and limited models; Pro adds full model availability and cloud agents",
+              "Desktop app, browser, IDE extensions"
+            ],
+            "status": "working",
+            "recordKey": "devin-pricing",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-27",
+            "sourceUrl": "https://windsurf.com/pricing"
+          },
+          {
+            "cells": [
+              "OppyDev",
+              "Beta desktop coding agent, transparent and customizable",
+              "Free tier; paid credit top-ups or subscription",
+              "Free use with your own API keys; beta promo codes have offered 500,000 free GPT-4 tokens",
+              "Windows and macOS desktop app"
+            ],
+            "status": "working",
+            "recordKey": "oppydev-download",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "observedAt": "2026-12-27",
+            "sourceUrl": "https://oppydev.ai/download/"
+          },
+          {
+            "cells": [
+              "GAMA Harness (GAMACODE)",
+              "Open source coding agent workbench, self hosted, bring your own key",
+              "Free; you supply the model API key",
+              "Streaming agent runs with local tools and MCP support",
+              "Web UI / PWA on your own machine"
+            ],
+            "status": "working",
+            "recordKey": "gama-harness-repo",
+            "evidenceRefs": [
+              "ev_022"
+            ],
+            "observedAt": "2026-12-27",
+            "sourceUrl": "https://github.com/gamai-io/gama-harness"
+          },
+          {
+            "cells": [
+              "Little Monkey",
+              "Local-first coding agent with sandboxed tools",
+              "Free, open source",
+              "Durable background tasks; execution is inspectable",
+              "macOS, Windows, Linux"
+            ],
+            "status": "working",
+            "recordKey": "little-monkey-repo",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-27",
+            "sourceUrl": "https://github.com/sarollahi/little-monkey"
+          },
+          {
+            "cells": [
+              "Robota",
+              "Open source TypeScript framework for building coding agents",
+              "Free, open source",
+              "Multi-provider model support (Anthropic, OpenAI, Google), tool calling, hooks, streaming",
+              "CLI on your own machine"
+            ],
+            "status": "working",
+            "recordKey": "robota-repo",
+            "evidenceRefs": [
+              "ev_025"
+            ],
+            "observedAt": "2026-12-27",
+            "sourceUrl": "https://github.com/woojubb/robota"
+          }
+        ],
+        "lastCheckedAt": "2026-12-27"
+      }
+    },
+    {
+      "id": "start",
+      "title": "Start comparing",
+      "body": "Run the comparer above and shortlist in minutes."
+    },
+    {
+      "id": "faq",
+      "title": "Questions developers ask before choosing",
+      "body": "Short answers to what people weigh when they compare AI coding agents. Each one names its source where a figure is given."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is an agentic AI coding tool?",
+      "answer": "It is a tool that carries a coding task through many steps on its own: it plans the work, reads and edits files, runs commands and commits through git integration, and checks its own output as it goes. That is what \"agentic coding\" means, as opposed to single-line autocomplete. Devin's cloud agents and self hosted workbenches like GAMA Harness are examples of the category, at very different price points."
+    },
+    {
+      "question": "How much does an AI coding agent cost?",
+      "answer": "Coding agent pricing spans a wide range. Devin, for example, publishes a Free tier at $0, Pro at $20 per month, Max at $200 per month and Teams at $80 per month for up to 100 members, as listed on its official pricing page on 27 December 2026. Open source coding agents cost nothing themselves but bill you through the model API key you bring, so your real cost follows your usage."
+    },
+    {
+      "question": "Are there free agentic coding tools worth using?",
+      "answer": "Yes, in three forms. Vendors' free tiers (Devin Free has a light quota and limited models). Beta tools you can use free with your own API keys (OppyDev's free tier works this way). And open source projects you can self host, like GAMA Harness or Little Monkey, which run on your machine at no license cost. Free always means some limit applies — a quota, a beta label or your own API bill."
+    },
+    {
+      "question": "What should I check before picking a tool?",
+      "answer": "Five things decide most choices: the usage quotas on the plan you would actually buy; model support on that same plan, since cheap tiers often exclude frontier models; whether its ide integration fits your workflow or you want a terminal based tool; mcp support, if you need your own tools and data connected; and whether a self hosted or open source option matters for your code's confidentiality. Compare those fields side by side before reading any review."
+    },
+    {
+      "question": "How current is the information on this site?",
+      "answer": "Every figure carries the date it was verified and a link to its official source. Prices and quotas change without notice, so treat the date on a row as part of the fact. If you land on a vendor page and see something that no longer matches a row here, report it through the contact page. The site's data practices are described in its [privacy policy](/privacy/)."
+    },
+    {
+      "question": "Does this site track me or take my data?",
+      "answer": "No account is needed to use the comparison and the site runs no advertising or tracking cookies; what the pages store is limited to what they need to work, as the [privacy policy](/privacy/) and the [cookie note](/cookies/) state. The comparison itself runs in your browser. If you write to the site through the contact form, the message is kept so the owner can reply and act on it. Site use is otherwise governed by the [terms of use](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/",
+        "description": "An independent site run by its owner that publishes a monthly verified comparison of agentic AI coding tools."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is an agentic AI coding tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a tool that carries a coding task through many steps on its own: it plans the work, reads and edits files, runs commands and commits through git integration, and checks its own output as it goes. That is what agentic coding means, as opposed to single-line autocomplete. Devin's cloud agents and self hosted workbenches like GAMA Harness are examples of the category, at very different price points."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does an AI coding agent cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coding agent pricing spans a wide range. Devin publishes a Free tier at $0, Pro at $20 per month, Max at $200 per month and Teams at $80 per month for up to 100 members, as listed on its official pricing page on 27 December 2026. Open source coding agents cost nothing themselves but bill you through the model API key you bring, so your real cost follows your usage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there free agentic coding tools worth using?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, in three forms. Vendors' free tiers (Devin Free has a light quota and limited models). Beta tools you can use free with your own API keys (OppyDev's free tier works this way). And open source projects you can self host, like GAMA Harness or Little Monkey, which run on your machine at no license cost. Free always means some limit applies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I check before picking a tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Five things: the usage quotas on the plan you would actually buy; model support on that same plan; whether its IDE integration fits your workflow or you want a terminal based tool; MCP support, if you need your own tools connected; and whether a self hosted or open source option matters for confidentiality. Compare those fields side by side before reading any review."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How current is the information on this site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every figure carries the date it was verified and a link to its official source. Prices and quotas change without notice, so treat the date on a row as part of the fact. If you land on a vendor page and see something that no longer matches a row here, report it through the contact page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this site track me or take my data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No account is needed and the site runs no advertising or tracking cookies; the comparison runs in your browser. Messages sent through the contact form are kept so the owner can reply."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

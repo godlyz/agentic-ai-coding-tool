@@ -1,0 +1,87 @@
+{
+  "title": "Privacy Policy — Agentic AI Coding Tool",
+  "description": "How Agentic AI Coding Tool handles the small amount of data it receives: form messages, basic logs and cookies. No account and no code is collected.",
+  "h1": "Privacy Policy",
+  "heroText": "Agentic AI Coding Tool compares and reviews AI coding tools. It is an independent site run by its owner. This page explains the only personal data the site can receive: what you write in the contact form, standard server logs, and the cookies described on the [cookies page](/cookies/).",
+  "ctas": [
+    {
+      "label": "Read the cookie details",
+      "href": "/cookies/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-do-not-collect",
+      "title": "What this site never collects",
+      "body": "The site publishes research, not a hosted tool. You never create an account, and you never paste a repository, an API key, or code into this site.",
+      "items": [
+        {
+          "title": "No accounts",
+          "body": "There is no sign-in, so the site holds no username, password or billing details for anyone."
+        },
+        {
+          "title": "No code or keys",
+          "body": "Nothing on this site asks you to connect a git repository or enter an api key. Comparisons and configuration guides are written from public vendor pages, not from your projects."
+        },
+        {
+          "title": "No uploads",
+          "body": "The site stores no files. Reading a comparison here involves no download beyond the page itself."
+        }
+      ]
+    },
+    {
+      "id": "what-we-receive",
+      "title": "What the site receives",
+      "body": "Three things, each kept to the minimum the feature needs.",
+      "items": [
+        {
+          "title": "Contact form messages",
+          "body": "When you write through the [contact form](/contact/), the site's backend keeps your message so the owner can read and reply to it. Include only what you want the owner to have."
+        },
+        {
+          "title": "Server logs",
+          "body": "Like any website, the server records requests such as pages viewed, approximate region, browser type and time. Logs are used to keep the site working and are not sold."
+        },
+        {
+          "title": "Cookies",
+          "body": "Basic cookies keep the site working and measure which pages are read. The [cookie page](/cookies/) lists them and how to refuse them."
+        }
+      ]
+    },
+    {
+      "id": "sharing",
+      "title": "Sharing and your choices",
+      "body": "Messages from the contact form are seen only by the owner. No data is sold or used for advertising. To ask for a message of yours to be deleted, send the request through the [contact form](/contact/) and describe which message it was. If this policy ever changes, the change is dated on this page."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does this site need my OpenAI or Anthropic API key?",
+      "answer": "No. Agentic AI Coding Tool is a review and comparison site, not a coding agent itself. It never asks for an api key, a token, or access to your code. If any page ever asks for credentials, it is not this site."
+    },
+    {
+      "question": "Do you track which AI coding tools I compare?",
+      "answer": "No. Pages are read anonymously. Server logs record that a page was requested, not who you are, and logs are not used to build a profile."
+    },
+    {
+      "question": "How do I get my contact message deleted?",
+      "answer": "Send a deletion request through the contact form. Say roughly when you wrote and what the message was about, and the owner will remove it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

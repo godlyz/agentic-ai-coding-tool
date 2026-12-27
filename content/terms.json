@@ -1,0 +1,69 @@
+{
+  "title": "Terms of Use — Agentic AI Coding Tool",
+  "description": "The terms for using Agentic AI Coding Tool: an independent comparison site for AI coding agents. Content is informational and vendor details carry their observation date.",
+  "h1": "Terms of Use",
+  "heroText": "By using Agentic AI Coding Tool you agree to these terms. The site is an independent publication run by its owner. It reviews and compares AI coding agents — tools such as terminal based coding agents and IDE assistants — and it is not affiliated with any of the vendors it covers.",
+  "ctas": [
+    {
+      "label": "See the latest comparisons",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Contact the owner",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "independence",
+      "title": "Independent reviews, no affiliation",
+      "body": "The site names and links vendor products for identification and review. That is descriptive use: it does not imply sponsorship or endorsement. When a page states what a vendor offers or charges, it links the vendor's own page and shows the date the detail was read — for example, Devin's plan page was read on 2026-12-27. Vendors change their plans, so always confirm current details on the vendor's page before you buy."
+    },
+    {
+      "id": "information-only",
+      "title": "The content is information, not advice",
+      "body": "Comparisons, [model support notes](/) and pricing summaries are research to help you choose a coding agent. They are not a purchase recommendation, and the owner is not responsible for what a third-party tool does to your code, your repository or your bill. Before adopting any agent — cloud or terminal based coding agent — read the vendor's own terms, pricing and security docs, including how its git integration handles your repository, and test on a branch you can afford to lose."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Using this site",
+      "body": "You may read, quote and link to these pages with attribution. Do not republish whole pages as your own, scrape the site in a way that degrades it for other readers, or submit contact-form messages that are spam, unlawful or abusive. The owner may remove such messages and may update or correct any page; material changes are noted on the page."
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The site is provided as is. Details such as free tier terms, quotas and plan prices change without notice, and the owner does not guarantee that every figure is current between observation dates. If you find an error, the fastest fix is to report it: send the page and the detail through the [contact form](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I rely on a price or quota listed here?",
+      "answer": "Treat it as a snapshot taken on the date shown with the row. Vendors revise plans often, so confirm on the vendor's own pricing page before you commit money."
+    },
+    {
+      "question": "Is this site owned by or endorsed by any tool vendor?",
+      "answer": "No. It is an independent site run by its owner. Vendor names appear only to identify and review the products."
+    },
+    {
+      "question": "May I quote a comparison in my own article?",
+      "answer": "Yes, with a link back to the page you quoted. Republishing an entire page is not permitted."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

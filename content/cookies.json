@@ -1,0 +1,88 @@
+{
+  "title": "Cookie Policy — Agentic AI Coding Tool",
+  "description": "Which cookies Agentic AI Coding Tool sets, why, and how to refuse them. No advertising cookies and no cross-site tracking.",
+  "h1": "Cookie Policy",
+  "heroText": "This page lists the cookies Agentic AI Coding Tool can set in your browser and why each exists. The site sets no advertising cookies and follows no one across other websites.",
+  "ctas": [
+    {
+      "label": "Read the full privacy policy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "which-cookies",
+      "title": "Cookies the site uses",
+      "body": "Two small groups, both optional to the visitor except where noted.",
+      "table": {
+        "caption": "Cookies used on this site",
+        "columns": [
+          "Group",
+          "Purpose",
+          "Can you refuse it?"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Essential",
+              "Keeps page security and the contact form working; remembers nothing about you between visits.",
+              "No — without it the form cannot submit."
+            ],
+            "status": "working",
+            "recordKey": "cookies-essential",
+            "observedAt": "2026-12-27",
+            "sourceUrl": "https://site.example/cookies/"
+          },
+          {
+            "cells": [
+              "Anonymous measurement",
+              "Counts page views so the owner knows which comparisons to update next. No identifiers that name you.",
+              "Yes — blocking it changes nothing you can see."
+            ],
+            "status": "working",
+            "recordKey": "cookies-analytics",
+            "observedAt": "2026-12-27",
+            "sourceUrl": "https://site.example/cookies/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-27"
+      }
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "How to control cookies",
+      "body": "Every browser lets you block or delete cookies in its settings (Chrome, Firefox, Safari and Edge all document this under Privacy or Cookies). Blocking the measurement group leaves the site fully usable. Clearing cookies does not log you out of anything here, because the site has no accounts."
+    },
+    {
+      "id": "third-parties",
+      "title": "Third parties",
+      "body": "Vendor pages open in a new tab; the site sets no cookies through them. If a page ever embeds third-party content, that party's own cookie policy applies and the embed is labelled on the page. Questions about this policy go through the [contact form](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will blocking cookies break the site?",
+      "answer": "No. Articles, comparison tables and guides all read normally without cookies. Only the contact form needs the essential group to submit."
+    },
+    {
+      "question": "Do you use cookies for advertising?",
+      "answer": "No. The site sets no advertising or retargeting cookies and sells no audience data."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

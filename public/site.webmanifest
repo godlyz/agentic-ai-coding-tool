@@ -1,0 +1,16 @@
+{
+  "name": "Agentic AI Coding Tool",
+  "short_name": "Agentic AI Coding Tool",
+  "description": "Compare agentic AI coding tools side by side: pricing, quotas, models and platforms. Every fact sourced and dated, re-verified every month.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0e2226",
+  "theme_color": "#0e2226",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
