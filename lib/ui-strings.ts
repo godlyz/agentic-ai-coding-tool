@@ -12,13 +12,55 @@
 // that does import it ships only these strings, never lib/site-config.json.
 // A new language is then a data change: add its entry below and its pages
 // under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  // Chrome
+  skip: "Skip to content",
+  menu: "Menu",
+  menuClose: "Close menu",
+
+  // Comparer (data-capability="comparer-dataset-query")
+  searchLabel: "Search the verified tools",
+  searchPlaceholder: "Try “Devin”, “open source”, “MCP”…",
+  surfaceLabel: "Where it runs",
+  surfaceAll: "All surfaces",
+  surfaceDesktop: "Desktop app",
+  surfaceBrowser: "Browser",
+  surfaceCli: "CLI / terminal",
+  surfaceSelfHosted: "Self-hosted",
+  showAll: "Show all {count} tools",
+  showFewer: "Show fewer",
+  countArrival: "{count} tools, all rows re-checked monthly",
+  countOne: "1 tool matches",
+  countMany: "{count} tools match",
+  clearFilters: "Clear filters",
+  noMatch: "No tool matches — try a shorter search.",
+  verifiedChip: "Verified {date}",
+  sourceLabel: "source",
+  tableCaption: "Agentic AI coding tools — facts as verified on {date}",
+
+  // Contact form (data-capability="contact-form-send")
+  nameLabel: "Your name",
+  nameOptional: "optional",
+  emailLabel: "Your email",
+  kindLabel: "What is this about",
+  kindCorrection: "A stale or wrong fact",
+  kindTool: "A tool to verify",
+  kindSponsorship: "Sponsorship",
+  kindPrivacy: "A privacy request",
+  messageLabel: "Your message",
+  submit: "Send message",
+  sending: "Sending…",
+  stored: "Your message is stored. A reply goes to the email you gave.",
+  failed: "The message could not be stored right now — please try again in a moment.",
+  invalidEmail: "Add a valid email address so the owner can reply.",
+  invalidMessage: "Write between 10 and 4000 characters.",
+
+  // Chrome and shared blocks
+  navAria: "Site navigation",
+  faqTitle: "Common questions",
+  tableCheckedOn: "Checked {date}",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;

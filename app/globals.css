@@ -19,7 +19,7 @@
   --color-muted: var(--text-muted);
   --color-line: var(--line);
   --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
+  --color-accent-ink: var(--on-accent);
   --color-on-accent: var(--on-accent);
   --color-accent-soft: var(--accent-soft);
   --color-accent-line: var(--accent-line);
@@ -42,4 +42,766 @@
 
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
+}
+
+/* ============================================================
+   Agentic AI Coding Tool — the gold-stamp petrol ledger.
+   Tokens come from the approved recipe (components/native/
+   recipe-styles.ts, linked by PageRenderer). This sheet adds
+   the type steps, the fonts, and every site component's look.
+   Type scale: five steps only — 13 / 15.5 / 17 / 22 / 34 px;
+   no readable text sits below 13px. Control edges use --edge
+   (≥3:1 on the surface); table hairlines use --line.
+   ============================================================ */
+:root {
+  --font-heading: "Zilla Slab", Georgia, "Times New Roman", serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --step--1: 13px;
+  --step-0: 15.5px;
+  --step-1: 17px;
+  --step-2: 22px;
+  --step-3: 34px;
+  --step-4: 34px;
+  --step-5: 34px;
+  --bad-ink: #f2b8a0;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--step-1);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.wrap {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+/* The comp's container: hero and sections are full-bleed .ss-lines grids
+   (main itself is a lines grid), and their .wrap sits on the kit's feature
+   line, centred, so one left edge runs through header, tool and sections.
+   Named explicitly: a bare `feature` finds no line of that name and falls
+   back to the 80ch content track (measured 750px in Chromium). inline-size
+   100% is needed because auto margins alone make a grid item shrink to
+   fit-content instead of stretching across the span. */
+.ss-lines > .wrap {
+  grid-column: feature-start / feature-end;
+  inline-size: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* ---------- skip link ---------- */
+.ss-skip {
+  position: absolute;
+  left: 12px;
+  top: -64px;
+  z-index: 60;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 10px 16px;
+  border-radius: var(--radius-small);
+  font-weight: 700;
+  font-size: var(--step-0);
+  text-decoration: none;
+  transition: top 120ms ease;
+}
+.ss-skip:focus {
+  top: 12px;
+}
+
+/* ---------- header ---------- */
+.ss-header {
+  background: var(--background);
+  position: relative;
+  z-index: 40;
+}
+.ss-header-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 62px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  min-height: 44px;
+  padding: 2px 0;
+}
+.brand-logo {
+  width: 28px;
+  height: 28px;
+  flex: none;
+}
+.brand-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--step-1);
+  line-height: 1.15;
+  max-width: 16ch;
+}
+.ss-nav {
+  margin-left: auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.ss-nav-list {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ss-nav-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text-quiet);
+  text-decoration: none;
+  font-size: var(--step-0);
+  font-weight: 500;
+}
+.ss-nav-list a:hover {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.ss-nav-list a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.ss-menu-btn {
+  display: none;
+}
+.ss-menu-panel {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .ss-nav-list {
+    display: none;
+  }
+  .ss-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 16px;
+    background: var(--surface);
+    border: 2px solid var(--edge);
+    border-radius: var(--radius-small);
+    color: var(--text);
+    font: inherit;
+    font-size: var(--step-0);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .ss-menu-btn:hover {
+    border-color: var(--edge-hover);
+  }
+  .ss-menu-btn[aria-expanded="true"] {
+    background: var(--surface-alt);
+  }
+  .ss-menu-panel {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 10px);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 16px 36px rgba(4, 14, 16, 0.55);
+    min-width: 230px;
+    padding: 8px;
+    z-index: 50;
+  }
+  .ss-menu-panel ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 2px;
+  }
+  .ss-menu-panel a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 12px;
+    color: var(--text);
+    text-decoration: none;
+    border-radius: var(--radius-small);
+    font-size: var(--step-0);
+  }
+  .ss-menu-panel a:hover {
+    background: var(--surface-alt);
+  }
+  .ss-menu-panel a[aria-current="page"] {
+    color: var(--accent);
+    font-weight: 700;
+  }
+}
+
+/* ---------- hero: title, tool, then the lede ---------- */
+.ss-hero {
+  padding: 34px 0 56px;
+}
+.ss-hero h1 {
+  font-size: var(--step-3);
+  margin: 0 0 18px;
+  max-width: 26ch;
+}
+.ss-hero-intro {
+  margin: 18px 0 0;
+  color: var(--text-quiet);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  max-width: 78ch;
+}
+.ss-hero-intro a {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* ---------- the tool: a bounded panel, fields, table, note ---------- */
+.ss-tool {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+/* The kit spaces tool parts a group apart; the ledger reads tighter. */
+.ss-tool .ss-tool-body {
+  gap: var(--space-s);
+}
+.ss-tool .ss-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 12px;
+}
+/* Each field takes one column of the pair (the kit defaults a field to the
+   full row); label and control stack inside it on the kit's subgrid. The
+   higher specificity keeps this true whatever order the bundle loads in. */
+.ss-tool .ss-fields > .ss-field {
+  grid-column: auto;
+}
+.ss-tool .ss-fields .ss-search {
+  inline-size: 100%;
+}
+.ss-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.ss-field-label {
+  font-size: var(--step--1);
+  font-weight: 700;
+  color: var(--text-quiet);
+}
+.ss-field input,
+.ss-field select,
+.ss-form input,
+.ss-form select,
+.ss-form textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: var(--step-0);
+  color: var(--text);
+}
+.ss-form textarea {
+  border: 2px solid var(--edge);
+  border-radius: var(--radius-small);
+  background: var(--background);
+  resize: vertical;
+}
+.ss-form textarea:hover,
+.ss-form textarea:focus-visible {
+  border-color: var(--edge-hover);
+}
+.ss-form textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-color: var(--accent);
+}
+.ss-invalid,
+.ss-invalid:hover {
+  border-color: var(--bad, #d98a6d);
+}
+.ss-hint {
+  margin: 0;
+  color: var(--bad-ink, #f2b8a0);
+  font-size: var(--step--1);
+}
+.ss-optional {
+  color: var(--text-quiet);
+  font-weight: 400;
+}
+
+.ss-tablewrap {
+  overflow-x: auto;
+  margin-top: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-small);
+}
+/* Inside the tool body the grid gap already spaces the table. */
+.ss-tool-body .ss-tablewrap {
+  margin-top: 0;
+}
+/* The first column carries the tool's name and its verified chip; the
+   recipe's overflow-wrap:anywhere would otherwise let auto layout squeeze
+   it to a character's width. Floor it so the chip reads on one line. */
+.ss-table th:first-child,
+.ss-table td:first-child {
+  min-width: 176px;
+}
+.ss-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--step-0);
+}
+/* The comparer's ledger: fixed columns so the table holds its shape at any
+   width — the name column takes 200px, the rest share what is left, and
+   under 860px the frame scrolls instead of squeezing. */
+.ss-cmp-table {
+  table-layout: fixed;
+  min-width: 860px;
+  font-size: var(--step--1);
+}
+.ss-cmp-table th:first-child {
+  width: 200px;
+}
+.ss-cmp-table th:first-child,
+.ss-cmp-table td:first-child {
+  min-width: 0;
+}
+.ss-table caption {
+  text-align: left;
+  font-size: var(--step--1);
+  color: var(--text-quiet);
+  padding: 10px 12px 4px;
+}
+.ss-table th {
+  font-size: var(--step--1);
+  color: var(--text-quiet);
+  padding: 9px 12px;
+  background: var(--surface-alt);
+}
+.ss-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  color: var(--text);
+}
+.ss-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.ss-table tbody tr:hover td {
+  background: #1b393f;
+}
+.ss-table tbody tr {
+  animation: row-settle 160ms ease-out both;
+}
+@keyframes row-settle {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+}
+.ss-table td.tool strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: var(--step-1);
+  line-height: 1.25;
+}
+/* The name and its verified chip read as one unit. */
+.ss-table .toolhead {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.ss-table td.tool > .verified-chip {
+  margin-top: 6px;
+}
+.ss-table .verified-chip {
+  border-radius: 999px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+/* The source link travels with the row's last cell, as the comp draws it. */
+.ss-table .src {
+  font-size: var(--step--1);
+  color: var(--secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ss-empty-row td {
+  color: var(--text-quiet);
+  font-style: italic;
+}
+
+.ss-tool-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 0;
+}
+.ss-count {
+  color: var(--text-quiet);
+  font-size: var(--step--1);
+}
+.ss-quiet {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--edge);
+  color: var(--text-quiet);
+  border-radius: var(--radius-small);
+  padding: 8px 14px;
+  font: inherit;
+  font-size: var(--step--1);
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+  text-decoration: none;
+}
+.ss-quiet:hover {
+  color: var(--text);
+  border-color: var(--edge-hover);
+}
+.ss-quiet:active {
+  color: var(--text);
+  background: var(--surface-alt);
+}
+.ss-primary {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 0;
+  border-radius: var(--radius-control, var(--radius-small));
+  padding: 12px 20px;
+  font: inherit;
+  font-size: var(--step-0);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  min-height: 44px;
+}
+.ss-primary:hover {
+  filter: brightness(1.07);
+}
+.ss-primary:active {
+  filter: brightness(0.92);
+}
+.ss-primary[disabled],
+button.ss-primary:disabled {
+  opacity: 0.65;
+  cursor: progress;
+  filter: none;
+}
+
+/* ---------- sections below the tool ---------- */
+.ss-section {
+  padding: 52px 0;
+}
+.ss-section h2 {
+  font-size: var(--step-2);
+  margin: 0 0 12px;
+  max-width: 34ch;
+}
+.ss-section-body {
+  margin: 0;
+  max-width: 74ch;
+  font-size: var(--step-1);
+  line-height: 1.6;
+}
+/* Links inside reading text carry their own underline: colour alone never
+   marks a link (axe 1.4.1), and Tailwind's preflight drops the default. */
+.ss-section-body a,
+.ss-doc-lede a,
+.ss-faq-item p a,
+.ss-card p a,
+.ss-table-note a,
+.ss-form-status a {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.ss-alt {
+  background: var(--surface);
+}
+.ss-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.ss-card {
+  padding: 0;
+}
+.ss-card h3 {
+  font-size: var(--step-1);
+  margin: 0 0 8px;
+}
+.ss-card p {
+  margin: 0;
+  color: var(--text-quiet);
+  font-size: var(--step-0);
+  line-height: 1.55;
+}
+.ss-table-note {
+  margin: 12px 0 0;
+  color: var(--text-quiet);
+  font-size: var(--step--1);
+}
+.ss-cta-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.ss-faq-list {
+  max-width: 78ch;
+  margin-top: 6px;
+}
+.ss-faq-item {
+  margin-top: 18px;
+}
+.ss-faq-item p {
+  margin: 0;
+  font-size: var(--step-1);
+  line-height: 1.6;
+}
+
+/* ---------- legal + contact pages ---------- */
+.ss-doc-hero {
+  padding: 40px 0 10px;
+}
+.ss-doc-hero h1 {
+  font-size: var(--step-3);
+  margin: 0 0 14px;
+}
+.ss-doc-lede {
+  margin: 0;
+  max-width: 74ch;
+  font-size: var(--step-1);
+  line-height: 1.6;
+}
+.ss-doc-cols {
+  max-width: 76ch;
+}
+.ss-def-list {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px 32px;
+}
+.ss-contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 24px;
+  align-items: start;
+  padding: 26px 0 0;
+}
+.ss-form {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.ss-submit {
+  width: 100%;
+}
+.ss-form-status {
+  margin: 0;
+  min-height: 1.5em;
+  font-size: var(--step-0);
+  color: var(--secondary);
+}
+.ss-form-status[data-state="error"] {
+  color: var(--bad-ink, #f2b8a0);
+}
+.ss-kinds {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+/* ---------- footer ---------- */
+.ss-footer {
+  background: var(--surface);
+  margin-top: 28px;
+  padding: 44px 0 30px;
+}
+.ss-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+}
+.ss-footer .brand-name {
+  font-size: var(--step-0);
+  max-width: 20ch;
+}
+.ss-footer .brand-logo {
+  width: 24px;
+  height: 24px;
+}
+.ss-footer-group h3 {
+  font-family: var(--font-body);
+  font-size: var(--step--1);
+  color: var(--text-quiet);
+  margin: 6px 0 12px;
+}
+.ss-footer-group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.ss-footer-group a {
+  color: var(--text-quiet);
+  text-decoration: none;
+  font-size: var(--step-0);
+}
+.ss-footer-group a:hover {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ss-footer-note {
+  margin: 30px 0 0;
+  color: var(--text-quiet);
+  font-size: var(--step--1);
+  line-height: 1.6;
+  max-width: 92ch;
+}
+
+/* ---------- phone: tables restack as labelled rows ---------- */
+@media (max-width: 700px) {
+  .ss-tool .ss-fields {
+    grid-template-columns: 1fr;
+  }
+  .ss-cmp-table {
+    min-width: 0;
+  }
+  /* display:block above covers table/tbody/tr/td only; the caption keeps
+     display:table-caption inside a block table and shrinks to a ~90px
+     anonymous table, wrapping one word per line. Make it a plain block. */
+  .ss-table caption {
+    display: block;
+    width: 100%;
+  }
+  .ss-contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .ss-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .ss-section {
+    padding: 40px 0;
+  }
+  .ss-table thead {
+    display: none;
+  }
+  .ss-table,
+  .ss-table tbody,
+  .ss-table tr,
+  .ss-table td {
+    display: block;
+    width: 100%;
+  }
+  .ss-table tbody tr {
+    border-bottom: 1px solid var(--line);
+    padding: 4px 0 8px;
+    margin: 0 0 6px;
+  }
+  .ss-table tbody tr:last-child {
+    margin-bottom: 0;
+  }
+  .ss-table td {
+    border-bottom: 0;
+    padding: 7px 12px;
+  }
+  td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: var(--step--1);
+    color: var(--text-quiet);
+    margin-bottom: 3px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ss-hero {
+    padding: 24px 0 44px;
+  }
+  .ss-hero h1 {
+    font-size: var(--step-3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
