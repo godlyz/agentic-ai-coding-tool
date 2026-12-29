@@ -1,35 +1,88 @@
 // The words the site's own code writes, in every language the site serves.
-//
 // Page copy lives in content/*.json. Everything else a visitor reads comes
 // from here: a tool's labels, buttons, placeholders, progress and result
 // states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// footer's own words. A client component receives uiStringsFor(language) as a prop.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  skipToMain: "Skip to the main content",
+  menuLabel: "Menu",
+  closeLabel: "Close",
+  // Header and footer
+  navLabel: "Main pages",
+  footerNavLabel: "Site pages",
+  // Table tool
+  toolLabel: "Filter the tool table",
+  toolQ: "Tool name",
+  toolQPlaceholder: "Type a tool name",
+  toolRuns: "Where it runs",
+  toolFree: "Free tier",
+  anyRuns: "Anywhere",
+  terminal: "Terminal",
+  editor: "Editor",
+  cloud: "Cloud",
+  desktop: "Desktop",
+  anyFree: "Any",
+  freeOnly: "Free tier only",
+  paidOnly: "Paid only",
+  filterAction: "Show matching tools",
+  countAll: "All {n} tools",
+  countSome: "{n} of {total} tools match",
+  countNone: "No tool matches these filters.",
+  clearFilters: "Clear the filters",
+  colTool: "Tool",
+  colRuns: "Where it runs",
+  colPricing: "Pricing",
+  colFree: "Free tier",
+  yes: "Yes",
+  no: "No",
+  resultLabel: "Matching tools",
+  working: "Filtering the table…",
+  // Compare two
+  compareLabel: "Compare two tools",
+  compareA: "First tool",
+  compareB: "Second tool",
+  pickTool: "Choose a tool",
+  compareAction: "Compare these two tools",
+  compareHint: "Pick two tools to see them side by side.",
+  sameTool: "Pick two different tools to compare them.",
+  compareNow: "Compare these tools now",
+  compareResultLabel: "Side by side",
+  readOn: "Read on",
+  tryPair: "Try this pair",
+  // Contact form
+  contactLabel: "Contact form",
+  contactTopic: "What is this about",
+  topicPrice: "A price or limit that looks wrong",
+  topicMissing: "A tool that is missing",
+  topicPrivacy: "A privacy request",
+  topicOther: "Something else",
+  readStamp: "Read {date}",
+  vendorLink: "vendor pricing",
+  contactMessage: "Your message",
+  contactMessagePlaceholder: "Name the tool, the plan and the figure you saw",
+  contactEmail: "Email for the reply",
+  contactEmailOptional: "Optional: only if you want an answer.",
+  contactSend: "Send the message",
+  contactSending: "Sending…",
+  contactEmpty: "Write a few words so it can be acted on.",
+  contactSent: "Message sent. Thank you.",
+  contactFailed: "Your message could not be sent. Try again.",
+  contactOffline: "The form needs a connection. Check it and try again.",
+  contactReady: "The message goes to the site's owner.",
+  // Section furniture
+  onThisPage: "On this page",
+  faqTitle: "Questions people ask",
+  priceListTitle: "Every tool by price and free tier",
+  backToTool: "Back to the tool",
+  checkedOn: "Last read {date}.",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
 export type UiStrings = Record<UiStringKey, string>;
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+const translations: Record<string, Partial<UiStrings>> = {};
 
 /** The strings of one language, the primary text filling any key it lacks. */
 export function uiStringsFor(language: string): UiStrings {
@@ -38,17 +91,15 @@ export function uiStringsFor(language: string): UiStrings {
   return { ...primary, ...own } as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
+/** Fill "{name}" slots. */
 export function formatMessage(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
 }
 
-/** A number as this language writes it (1,234.5 or 1.234,5). */
 export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
   return new Intl.NumberFormat(language || "en", options).format(value);
 }
 
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
 export function formatPrice(amount: number, currency: string, language: string): string {
   return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
 }

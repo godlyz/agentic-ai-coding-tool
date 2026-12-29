@@ -19,7 +19,139 @@
     {
       "id": "all-tools",
       "title": "Every tool in the list",
-      "body": "These are the agentic coding tools in the table above, as [Tool Questor's directory](https://toolquestor.com/) listed them on 29 December 2026. Its label freemium is shown here as a free tier with paid plans; the vendor's own pricing page decides what you pay."
+      "body": "These are the agentic coding tools in the table above, as [Tool Questor's directory](https://toolquestor.com/) listed them on 29 December 2026. Its label freemium is shown here as a free tier with paid plans; the vendor's own pricing page decides what you pay.",
+      "table": {
+        "caption": "Tools, where they run and how they charge, as read on 29 Dec 2026",
+        "columns": [
+          "Tool",
+          "Where it runs",
+          "Pricing model as listed",
+          "Free tier"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Claude Code",
+              "Terminal",
+              "Paid subscription",
+              "No free tier"
+            ]
+          },
+          {
+            "cells": [
+              "Cursor",
+              "Editor",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Gemini CLI",
+              "Terminal",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Codex",
+              "Terminal",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "GitHub Copilot",
+              "Editor",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Cursor CLI",
+              "Terminal",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Qwen Code",
+              "Terminal",
+              "Paid subscription",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "OpenCode",
+              "Terminal",
+              "Free",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Zed",
+              "Editor",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "JetBrains AI",
+              "Editor",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Kimi Code",
+              "Terminal",
+              "Paid subscription",
+              "No free tier"
+            ]
+          },
+          {
+            "cells": [
+              "Amp",
+              "Terminal",
+              "Paid usage",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Windsurf",
+              "Editor",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Cline",
+              "Editor",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          },
+          {
+            "cells": [
+              "Amazon Q Developer",
+              "Editor",
+              "Free tier with paid plans",
+              "Yes"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
     },
     {
       "id": "how-to-choose",

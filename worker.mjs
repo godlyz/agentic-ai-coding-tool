@@ -196,12 +196,25 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import { handleContact } from "./backend/contact.mjs";
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // The plan's backend contract declares one dynamic route: POST /api/_site/contact
+    // (contact page form -> D1 table shipsite_contact_messages). Every other
+    // /api/ address is unknown: answer 404 JSON rather than a page.
+    const pathname = new URL(request.url).pathname;
+    if (pathname === "/api/_site/contact" || pathname.startsWith("/api/")) {
+      const api = await handleContact(request, env) ?? new Response(JSON.stringify({ ok: false, error: "not_found" }), { status: 404, headers: { "content-type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      const ah = new Headers(api.headers);
+      ah.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+      ah.set("X-Content-Type-Options", "nosniff");
+      return new Response(api.body, { status: api.status, headers: ah });
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

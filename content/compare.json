@@ -54,93 +54,43 @@
             "cells": [
               "Claude Code vs Cursor",
               "Terminal against editor. Claude Code is listed as a paid subscription, Cursor as a free tier with paid plans."
-            ],
-            "status": "working",
-            "recordKey": "pair-claude-code-cursor",
-            "evidenceRefs": [
-              "ev_071"
-            ],
-            "observedAt": "2026-12-29",
-            "sourceUrl": "https://toolquestor.com/"
+            ]
           },
           {
             "cells": [
               "Cursor vs Cursor CLI",
               "Same vendor, two homes: an AI-native editor and a terminal agent. Both carry a free tier in the listing."
-            ],
-            "status": "working",
-            "recordKey": "pair-cursor-cursor-cli",
-            "evidenceRefs": [
-              "ev_071"
-            ],
-            "observedAt": "2026-12-29",
-            "sourceUrl": "https://toolquestor.com/"
+            ]
           },
           {
             "cells": [
               "Qwen Code vs OpenCode",
               "Both open source terminal agents. Qwen Code is listed with a paid subscription, OpenCode as free."
-            ],
-            "status": "working",
-            "recordKey": "pair-qwen-code-opencode",
-            "evidenceRefs": [
-              "ev_071"
-            ],
-            "observedAt": "2026-12-29",
-            "sourceUrl": "https://toolquestor.com/"
+            ]
           },
           {
             "cells": [
               "Claude Code vs Codex",
               "Anthropic's and OpenAI's agents. The listing gives Codex a free tier and Claude Code a subscription only."
-            ],
-            "status": "working",
-            "recordKey": "pair-claude-code-codex",
-            "evidenceRefs": [
-              "ev_071"
-            ],
-            "observedAt": "2026-12-29",
-            "sourceUrl": "https://toolquestor.com/"
+            ]
           },
           {
             "cells": [
               "Cursor vs Zed",
               "Two editors with AI. Cursor is built as an AI-native editor; Zed is a Rust editor with AI and collaboration added."
-            ],
-            "status": "working",
-            "recordKey": "pair-cursor-zed",
-            "evidenceRefs": [
-              "ev_071"
-            ],
-            "observedAt": "2026-12-29",
-            "sourceUrl": "https://toolquestor.com/"
+            ]
           },
           {
             "cells": [
               "JetBrains AI vs Cursor",
               "For developers already inside a JetBrains IDE against those willing to change editors."
-            ],
-            "status": "working",
-            "recordKey": "pair-jetbrains-ai-cursor",
-            "evidenceRefs": [
-              "ev_071"
-            ],
-            "observedAt": "2026-12-29",
-            "sourceUrl": "https://toolquestor.com/"
+            ]
           },
           {
             "cells": [
               "Kimi Code vs Claude Code",
               "Kimi Code comes with Kimi's Plus plan at $15 a month on annual billing, beside a limited Free plan (read 26 December 2026). Claude Code is listed as subscription only."
-            ],
-            "status": "working",
-            "recordKey": "pair-kimi-code-claude-code",
-            "evidenceRefs": [
-              "ev_071",
-              "ev_073"
-            ],
-            "observedAt": "2026-12-29",
-            "sourceUrl": "https://pickaidir.com/tool/kimi-k3-1-pro/"
+            ]
           }
         ],
         "lastCheckedAt": "2026-12-29"
