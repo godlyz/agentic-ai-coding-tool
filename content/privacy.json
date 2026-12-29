@@ -1,0 +1,75 @@
+{
+  "title": "Agentic AI Coding Tool Privacy Policy",
+  "description": "What Agentic AI Coding Tool keeps when you write through the contact form, what it does not collect, and how to ask for a message to be deleted.",
+  "h1": "Agentic AI Coding Tool privacy policy",
+  "heroText": "This site has no accounts and sells nothing, so it collects very little. This page says what is kept when you write to the owner, what is never collected, and how to ask for a deletion. Cookie use has its own [cookie policy](/cookies/).",
+  "ctas": [
+    {
+      "label": "Ask for a deletion",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-kept",
+      "title": "What the site keeps",
+      "body": "The only personal data this site holds is what a visitor chooses to send.",
+      "items": [
+        {
+          "title": "Contact form messages",
+          "body": "The text of your message and anything you write in the name field are stored by the site's own backend so the owner can read and answer them."
+        },
+        {
+          "title": "What is not required",
+          "body": "The form does not ask for an email address, phone number or account. Do not paste API keys, passwords or source code into a message."
+        }
+      ]
+    },
+    {
+      "id": "what-is-not-collected",
+      "title": "What the site does not collect",
+      "body": "Browsing the price tables and comparisons leaves no personal record.",
+      "items": [
+        {
+          "title": "No accounts",
+          "body": "There is no sign-up, so there is no profile, password or list of members."
+        },
+        {
+          "title": "No sale of data",
+          "body": "Nothing sent to the site is sold, rented or shared with the vendors it names."
+        },
+        {
+          "title": "Your work with a tool",
+          "body": "Code, prompts and files you give a coding agent go to that vendor under its own policy, never to this site."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Asking for a deletion",
+      "body": "Write through the [contact form](/contact/) and quote part of the message you want removed.",
+      "items": [
+        {
+          "title": "How requests are handled",
+          "body": "A request is checked against the stored messages, and a matching message is deleted from the site's storage."
+        },
+        {
+          "title": "Questions about this policy",
+          "body": "Send them the same way, with the word privacy in the message. The rules for using the site are in the [terms of use](/terms/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://site.example/privacy/",
+    "name": "Agentic AI Coding Tool privacy policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Agentic AI Coding Tool",
+      "url": "https://site.example/"
+    }
+  }
+}

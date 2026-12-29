@@ -1,0 +1,253 @@
+{
+  "title": "Agentic Coding Tools Comparison: Compare Two Side by Side",
+  "description": "Agentic AI Coding Tool puts any two agentic coding tools side by side: where each runs, pricing plans, free tier and limits, with the date each detail was read. Free, no sign-up.",
+  "h1": "Compare agentic coding tools side by side",
+  "heroText": "Pick two tools and this agentic coding tools comparison lines up where each runs, its pricing model, its free tier and the date those details were read. It is free and needs no sign-up. With more than two candidates, start from the [full table](/).",
+  "ctas": [
+    {
+      "label": "Compare two tools now",
+      "href": "/compare/",
+      "primary": true
+    },
+    {
+      "label": "See every tool's price",
+      "href": "/prices/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-look-at",
+      "title": "What to look at first",
+      "body": "Two columns say little until you know which lines decide the choice. Read them in this order.",
+      "items": [
+        {
+          "title": "Where it runs",
+          "body": "A terminal agent, an editor agent and a cloud agent change different parts of your day. The one that fits the place you already work in saves the most time."
+        },
+        {
+          "title": "How it charges",
+          "body": "A per seat subscription costs the same for light and heavy users. Usage-based pricing bills tokens, so compare the figure against your own monthly volume."
+        },
+        {
+          "title": "What the free tier allows",
+          "body": "Look past the word free to the limits: requests per period, models included and whether a card is required. That is what you can test before paying."
+        },
+        {
+          "title": "How the work comes back",
+          "body": "One agent leaves edits in your local files for review. Another runs as background agents and returns a pull request. Decide which you would rather check."
+        }
+      ]
+    },
+    {
+      "id": "common-pairs",
+      "title": "Common pairings",
+      "body": "Pairings worth reading first, each with the line that settles it. Labels follow [Tool Questor's directory](https://toolquestor.com/) and [PickAI's Kimi page](https://pickaidir.com/tool/kimi-k3-1-pro/), both read in December 2026.",
+      "table": {
+        "caption": "Seven pairings and the difference that decides each, as read on 29 Dec 2026",
+        "columns": [
+          "Pairing",
+          "The difference that decides"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Claude Code vs Cursor",
+              "Terminal against editor. Claude Code is listed as a paid subscription, Cursor as a free tier with paid plans."
+            ],
+            "status": "working",
+            "recordKey": "pair-claude-code-cursor",
+            "evidenceRefs": [
+              "ev_071"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://toolquestor.com/"
+          },
+          {
+            "cells": [
+              "Cursor vs Cursor CLI",
+              "Same vendor, two homes: an AI-native editor and a terminal agent. Both carry a free tier in the listing."
+            ],
+            "status": "working",
+            "recordKey": "pair-cursor-cursor-cli",
+            "evidenceRefs": [
+              "ev_071"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://toolquestor.com/"
+          },
+          {
+            "cells": [
+              "Qwen Code vs OpenCode",
+              "Both open source terminal agents. Qwen Code is listed with a paid subscription, OpenCode as free."
+            ],
+            "status": "working",
+            "recordKey": "pair-qwen-code-opencode",
+            "evidenceRefs": [
+              "ev_071"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://toolquestor.com/"
+          },
+          {
+            "cells": [
+              "Claude Code vs Codex",
+              "Anthropic's and OpenAI's agents. The listing gives Codex a free tier and Claude Code a subscription only."
+            ],
+            "status": "working",
+            "recordKey": "pair-claude-code-codex",
+            "evidenceRefs": [
+              "ev_071"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://toolquestor.com/"
+          },
+          {
+            "cells": [
+              "Cursor vs Zed",
+              "Two editors with AI. Cursor is built as an AI-native editor; Zed is a Rust editor with AI and collaboration added."
+            ],
+            "status": "working",
+            "recordKey": "pair-cursor-zed",
+            "evidenceRefs": [
+              "ev_071"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://toolquestor.com/"
+          },
+          {
+            "cells": [
+              "JetBrains AI vs Cursor",
+              "For developers already inside a JetBrains IDE against those willing to change editors."
+            ],
+            "status": "working",
+            "recordKey": "pair-jetbrains-ai-cursor",
+            "evidenceRefs": [
+              "ev_071"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://toolquestor.com/"
+          },
+          {
+            "cells": [
+              "Kimi Code vs Claude Code",
+              "Kimi Code comes with Kimi's Plus plan at $15 a month on annual billing, beside a limited Free plan (read 26 December 2026). Claude Code is listed as subscription only."
+            ],
+            "status": "working",
+            "recordKey": "pair-kimi-code-claude-code",
+            "evidenceRefs": [
+              "ev_071",
+              "ev_073"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pickaidir.com/tool/kimi-k3-1-pro/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "worked-examples",
+      "title": "Two shortlists worked through",
+      "body": "The same comparison answers different questions for different developers.",
+      "items": [
+        {
+          "title": "Terminal user, no budget yet",
+          "body": "OpenCode is listed as free and Gemini CLI as an open source command-line tool by [ai-coding-tool.com](https://ai-coding-tool.com/) (read 29 December 2026). Pair either with Qwen Code to compare a free route against a paid subscription."
+        },
+        {
+          "title": "A team settled in one editor",
+          "body": "Pair Cursor with JetBrains AI. One asks the team to change editors, the other brings agents into the IDE they already have open. Then weigh both per seat figures against the team size."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Put your two finalists in the comparison",
+      "body": "Choose both above and read the deciding line."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I compare three or four tools at once?",
+      "answer": "Not here. This comparison takes two at a time, because a third column hides more than it shows. Narrow the field with the [table on the home page](/), then bring the last two here."
+    },
+    {
+      "question": "What does per seat mean when I compare plans?",
+      "answer": "Each person pays separately, so five developers pay five subscriptions. A usage-based plan has no seats and bills tokens instead. A per seat price looks small until you multiply it by your team."
+    },
+    {
+      "question": "Does a higher SWE-bench score settle the choice?",
+      "answer": "No. SWE-bench asks a model to fix real issues from open source repositories, so it measures that kind of task on that day. Your codebase, review habits and budget are not on the test. Use it to rule out weak candidates, not to pick the winner."
+    },
+    {
+      "question": "Why does a price here differ from a blog post?",
+      "answer": "Blog posts rarely say when they read a price, and plans change. Every figure here carries the day it was read and the page it came from. When a vendor's site and this comparison disagree, [send the tool and the figure you saw](/contact/) and it will be checked."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#org",
+        "name": "Agentic AI Coding Tool"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#compare-app",
+        "name": "Agentic AI Coding Tool comparison",
+        "url": "https://site.example/compare/",
+        "applicationCategory": "WebApplication",
+        "operatingSystem": "Any web browser",
+        "description": "A side-by-side comparison of any two agentic coding tools: where each runs, pricing model, free tier and the date each detail was read.",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#compare-faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I compare three or four tools at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not here. This comparison takes two at a time, because a third column hides more than it shows. Narrow the field with the table on the home page, then bring the last two here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does per seat mean when I compare plans?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each person pays separately, so five developers pay five subscriptions. A usage-based plan has no seats and bills tokens instead. A per seat price looks small until you multiply it by your team."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a higher SWE-bench score settle the choice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. SWE-bench asks a model to fix real issues from open source repositories, so it measures that kind of task on that day. Your codebase, review habits and budget are not on the test. Use it to rule out weak candidates, not to pick the winner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a price here differ from a blog post?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Blog posts rarely say when they read a price, and plans change. Every figure here carries the day it was read and the page it came from. When a vendor's site and this comparison disagree, send the tool and the figure you saw through the contact page and it will be checked."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Agentic AI Coding Tool Contact: Report a Price or a Missing Tool",
+  "description": "Write to the owner of Agentic AI Coding Tool through the contact form about a price or usage limit that looks wrong, a tool that is missing, or a privacy request.",
+  "h1": "Contact Agentic AI Coding Tool",
+  "heroText": "Use the form on this page to reach the owner of this site. Messages arrive through the site's own form and are kept for the owner; no address or phone number is needed. Tell us what you saw and where, and we can act on it.",
+  "ctas": [
+    {
+      "label": "Check the price tables",
+      "href": "/prices/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Three kinds of message are useful here. Each one is faster to act on when it names the page it concerns.",
+      "items": [
+        {
+          "title": "A price or limit that looks wrong",
+          "body": "Name the tool and the plan, the figure shown on this site, and the figure or wording on the vendor's own page if you have it."
+        },
+        {
+          "title": "A tool that is missing",
+          "body": "Give the tool's name and its pricing page. It will be considered for the comparison."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Say what you want removed. If it concerns a message you sent, quote a few words of it so it can be found."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What this site cannot help with",
+      "body": "Agentic AI Coding Tool is an independent site run by its owner and is not affiliated with any brand it names.",
+      "items": [
+        {
+          "title": "Your account or bill with a tool",
+          "body": "Refunds, cancellations, invoices and login problems belong to the vendor you paid. Contact that vendor's support."
+        },
+        {
+          "title": "Technical help with a coding agent",
+          "body": "Questions about setup, models or errors in a tool go to that tool's documentation or community."
+        },
+        {
+          "title": "Choosing for you",
+          "body": "The site gives facts to decide with. It does not recommend one vendor over another for your team."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": "https://site.example/contact/",
+    "name": "Contact Agentic AI Coding Tool",
+    "mainEntity": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "url": "https://site.example/contact/",
+      "availableLanguage": "English",
+      "description": "Message form on this page"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Agentic AI Coding Tool",
+      "url": "https://site.example/"
+    }
+  }
+}

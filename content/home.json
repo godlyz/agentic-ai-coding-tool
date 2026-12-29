@@ -1,0 +1,180 @@
+{
+  "title": "Agentic AI Coding Tool: Compare Prices, Limits & Free Tiers",
+  "description": "Agentic AI Coding Tool compares agentic coding tools by where they run, pricing plans and free tier. Every row shows the date it was read and its source. No sign-up.",
+  "h1": "Agentic AI Coding Tool: prices, limits, free tiers",
+  "heroText": "This is a list of agentic coding tools, each with where it runs, its pricing plans and whether it has a free tier. Every row shows the date it was read and the page it was read from. It is free and needs no sign-up. When two are left on your shortlist, [compare them side by side](/compare/).",
+  "ctas": [
+    {
+      "label": "Filter the tool table",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Compare two tools side by side",
+      "href": "/compare/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "all-tools",
+      "title": "Every tool in the list",
+      "body": "These are the agentic coding tools in the table above, as [Tool Questor's directory](https://toolquestor.com/) listed them on 29 December 2026. Its label freemium is shown here as a free tier with paid plans; the vendor's own pricing page decides what you pay."
+    },
+    {
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "body": "Five checks, in order, take you from fifteen rows to one or two tools worth a trial.",
+      "steps": [
+        {
+          "title": "Start where you already work",
+          "body": "A terminal agent fits a workflow built on the command line. An editor agent puts edits where you type. A cloud or desktop agent works away from both. Pick the agentic coding tool that lives in the place you open every day."
+        },
+        {
+          "title": "Read the free tier as a trial",
+          "body": "Check what the free tier includes: requests or tokens per period, which models, and whether it asks for a card. Those usage limits decide whether it is a test drive or a plan you can stay on."
+        },
+        {
+          "title": "Price the plan for your usage",
+          "body": "Most pricing plans are per seat, so a team pays once per person. Usage-based plans bill tokens instead, which suits light users and costs heavy ones more. Estimate a month before choosing between the two."
+        },
+        {
+          "title": "Count in your own key",
+          "body": "Some tools let you bring your own key from a model provider. The tool then charges little or nothing while the provider bills your usage, which can cost less than a flat plan if you work in bursts."
+        },
+        {
+          "title": "Run one real ticket",
+          "body": "Give the finalists a task from your backlog. A good agent reads the repository, edits several files and runs the tests. Background agents do this in the cloud and return a pull request for you to review."
+        }
+      ]
+    },
+    {
+      "id": "why-dates",
+      "title": "Why the date matters",
+      "body": "Limits and prices change without a news alert, so each row carries the day it was read instead of a promise of freshness.",
+      "items": [
+        {
+          "title": "Limits move",
+          "body": "[Tool Questor's news feed](https://toolquestor.com/) carried the headline that Claude Code weekly limits were set to shrink the next month, dated 30 August 2026. A plan you read about last spring may allow less today."
+        },
+        {
+          "title": "A free tier is bounded",
+          "body": "[PickAI's Kimi page](https://pickaidir.com/tool/kimi-k3-1-pro/), read on 26 December 2026, records a limited Free plan and Kimi Code arriving with Plus at $15 a month on annual billing."
+        },
+        {
+          "title": "Directories disagree",
+          "body": "[ai-coding-tool.com](https://ai-coding-tool.com/) names Claude Code, Cursor, Gemini CLI, Codex CLI and GitHub Copilot as its top tools, with no price or date on its home page (read 29 December 2026)."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Back to the table",
+      "body": "Set your conditions in the table above and keep the tools that fit."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is an agentic coding tool?",
+      "answer": "A coding agent that plans a task, edits files across a project and runs the result, instead of only suggesting the next line as you type. Earlier AI coding help predicted completions; an agentic one carries a multi-step job from your instruction to a change you can review."
+    },
+    {
+      "question": "Which agentic AI coding tool is best?",
+      "answer": "There is no single winner, because the tools differ by where they work. Claude Code is terminal-native, Cursor lives in its editor and Gemini CLI is open source, in the words of [ai-coding-tool.com](https://ai-coding-tool.com/) read on 29 December 2026. Match that to your own setup, then try the free tier."
+    },
+    {
+      "question": "Does open source mean free?",
+      "answer": "Not always. Open source says you can read, change and run the code yourself. Many such tools still send your prompts to a paid hosted model, so the license is free and the usage is not. Qwen Code and OpenCode are both described as open source, with different pricing labels in the list above."
+    },
+    {
+      "question": "How current are these prices?",
+      "answer": "Every row shows the date its details were read; the rows here were read on 29 December 2026. A vendor can change a price the next day, so its own pricing page is the final word. If you find one that disagrees, [tell us the tool and the figure you expected](/contact/)."
+    },
+    {
+      "question": "Is this site connected to the vendors it lists?",
+      "answer": "No. Agentic AI Coding Tool is an independent site run by its owner and is not affiliated with any brand it names. Some outbound links may be affiliate links: we may earn a commission at no cost to you, as the [privacy policy](/privacy/) explains."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#org",
+        "name": "Agentic AI Coding Tool"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#site",
+        "url": "https://site.example/",
+        "name": "Agentic AI Coding Tool",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/",
+        "applicationCategory": "WebApplication",
+        "operatingSystem": "Any web browser",
+        "description": "A filterable list of agentic coding tools with where each runs, its pricing model, free tier and the date each row was read.",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is an agentic coding tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A coding agent that plans a task, edits files across a project and runs the result, instead of only suggesting the next line as you type. Earlier AI coding help predicted completions; an agentic one carries a multi-step job from your instruction to a change you can review."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which agentic AI coding tool is best?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no single winner, because the tools differ by where they work. Claude Code is terminal-native, Cursor lives in its editor and Gemini CLI is open source, in the words of ai-coding-tool.com read on 29 December 2026. Match that to your own setup, then try the free tier."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does open source mean free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always. Open source says you can read, change and run the code yourself. Many such tools still send your prompts to a paid hosted model, so the license is free and the usage is not. Qwen Code and OpenCode are both described as open source, with different pricing labels in the list above."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How current are these prices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every row shows the date its details were read; the rows here were read on 29 December 2026. A vendor can change a price the next day, so its own pricing page is the final word. If you find one that disagrees, tell us the tool and the figure you expected through the contact page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this site connected to the vendors it lists?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Agentic AI Coding Tool is an independent site run by its owner and is not affiliated with any brand it names. Some outbound links may be affiliate links: we may earn a commission at no cost to you, as the privacy policy explains."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

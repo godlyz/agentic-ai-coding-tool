@@ -1,0 +1,13 @@
+{
+  "available": [
+    "/images/entities/pair-claude-code-cursor.svg",
+    "/images/entities/pair-cursor-cursor-cli.svg",
+    "/images/entities/pair-qwen-code-opencode.svg",
+    "/images/entities/pair-claude-code-codex.svg",
+    "/images/entities/pair-cursor-zed.svg",
+    "/images/entities/pair-jetbrains-ai-cursor.svg",
+    "/images/entities/pair-kimi-code-claude-code.svg",
+    "/images/entities/devin-pro.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Agentic AI Coding Tool Terms of Use",
+  "description": "The rules for using Agentic AI Coding Tool: an independent information site with no accounts, no warranty on vendors' prices, and your dealings with vendors under their terms.",
+  "h1": "Agentic AI Coding Tool terms of use",
+  "heroText": "By reading this site you accept these terms. They are short because the site is simple: it publishes prices and comparisons and asks for no account. How messages are stored is covered by the [privacy policy](/privacy/).",
+  "ctas": [
+    {
+      "label": "Report an outdated price",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-is",
+      "title": "What this site is",
+      "body": "Agentic AI Coding Tool is an independent site run by its owner and is not affiliated with any brand it names.",
+      "items": [
+        {
+          "title": "Information only",
+          "body": "Prices, usage limits and features are reported as vendors publish them. A vendor can change them after the date shown."
+        },
+        {
+          "title": "Product names",
+          "body": "Names and trademarks belong to their owners. They are used only to identify each tool."
+        },
+        {
+          "title": "Nothing is sold",
+          "body": "The site takes no payment and creates no account. Purchases happen on a vendor's own site."
+        }
+      ]
+    },
+    {
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "The content is free to read and to link to.",
+      "items": [
+        {
+          "title": "Your dealings with vendors",
+          "body": "When you sign up with or buy from a tool named here, your contract is with that vendor and its terms apply."
+        },
+        {
+          "title": "Fair use",
+          "body": "Do not overload the site with automated requests or republish its tables wholesale as your own."
+        },
+        {
+          "title": "Messages you send",
+          "body": "Do not include secrets or other people's personal data in a contact form message."
+        }
+      ]
+    },
+    {
+      "id": "liability-and-changes",
+      "title": "Liability and changes",
+      "body": "The site is provided as it is.",
+      "items": [
+        {
+          "title": "No warranty",
+          "body": "A figure can be out of date or misread. Check the vendor's page before you pay; a wrong figure can be reported through the [contact page](/contact/)."
+        },
+        {
+          "title": "Limit of responsibility",
+          "body": "The owner is not responsible for losses that follow from a decision made with the information here."
+        },
+        {
+          "title": "Changes to these terms",
+          "body": "When these terms change, the new text replaces this page. Closing the [cookie notice](/cookies/) is subject to the cookie policy."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://site.example/terms/",
+    "name": "Agentic AI Coding Tool terms of use",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Agentic AI Coding Tool",
+      "url": "https://site.example/"
+    }
+  }
+}

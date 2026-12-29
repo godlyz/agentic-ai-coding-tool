@@ -1,0 +1,278 @@
+{
+ "collection": "tools",
+ "observedAt": "2026-12-29T14:24:03.282Z",
+ "recordCount": 31,
+ "records": [
+  {
+   "name": "Claude Code",
+   "fields": {
+    "category": "agentic AI coding tool",
+    "configuration": "configurable via versioned repository-level artifacts such as Markdown and JSON files",
+    "configuration-practice": "users employ the broadest range of configuration mechanisms among studied tools"
+   },
+   "sourceUrl": "https://arxiv.org/abs/2602.14690"
+  },
+  {
+   "name": "Agentic Code",
+   "fields": {
+    "description": "set of instruction files for coding agents that read AGENTS.md",
+    "license": "MIT",
+    "required-runtime": "Node.js 22 or later",
+    "install-command": "npx agentic-code my-project",
+    "what-it-creates": "project with AGENTS.md and the .agents/ directory, initialized Git, and a first commit",
+    "change-sizing": "judges change size by what it has to decide: Small, Medium, Large",
+    "medium-change-flow": "design doc, confirmation, work plan, then implementation",
+    "large-change-flow": "product requirements document before the design",
+    "completion-criteria": "runs repository's own tests and checks before finishing",
+    "skills-command": "npx agentic-code skills --codex / --cursor / --path",
+    "compatible-tools": "Cursor, Codex CLI, Gemini CLI",
+    "language-support": "language-agnostic with extra references for TypeScript",
+    "built-on": "AGENTS.md specification"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": ".agents",
+   "fields": {
+    "name": ".agents"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": ".github/ assets",
+   "fields": {
+    "name": ".github/ assets"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "bin",
+   "fields": {
+    "name": "bin"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": ".gitignore",
+   "fields": {
+    "name": ".gitignore"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "AGENTS.md",
+   "fields": {
+    "name": "AGENTS.md"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "LICENSE",
+   "fields": {
+    "name": "LICENSE"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "README.md",
+   "fields": {
+    "name": "README.md"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "package.json",
+   "fields": {
+    "name": "package.json"
+   },
+   "sourceUrl": "https://github.com/shinpr/agentic-code"
+  },
+  {
+   "name": "Unit of work",
+   "fields": {
+    "autocomplete": "The next line",
+    "chat-assistant": "An answer or a snippet",
+    "agentic-coding": "A whole task: a bug fix, a feature, a migration"
+   },
+   "sourceUrl": "https://elvex.ai/glossary/agentic-coding"
+  },
+  {
+   "name": "Who edits files",
+   "fields": {
+    "autocomplete": "You",
+    "chat-assistant": "You, copying from the chat",
+    "agentic-coding": "The agent"
+   },
+   "sourceUrl": "https://elvex.ai/glossary/agentic-coding"
+  },
+  {
+   "name": "Runs commands and tests",
+   "fields": {
+    "autocomplete": "No",
+    "chat-assistant": "No",
+    "agentic-coding": "Yes, within the permissions you set"
+   },
+   "sourceUrl": "https://elvex.ai/glossary/agentic-coding"
+  },
+  {
+   "name": "Checks its own work",
+   "fields": {
+    "autocomplete": "No",
+    "chat-assistant": "No",
+    "agentic-coding": "Yes: it runs tests, reads errors and tries again"
+   },
+   "sourceUrl": "https://elvex.ai/glossary/agentic-coding"
+  },
+  {
+   "name": "Your job",
+   "fields": {
+    "autocomplete": "Accept or reject suggestions",
+    "chat-assistant": "Ask and paste",
+    "agentic-coding": "Set the goal, review and approve"
+   },
+   "sourceUrl": "https://elvex.ai/glossary/agentic-coding"
+  },
+  {
+   "name": "IDE agents",
+   "fields": {
+    "where-it-runs": "Inside your editor, on your machine",
+    "supervision": "High — you watch and approve edits live",
+    "current-examples": "Cursor's agent mode ; GitHub Copilot agent mode",
+    "best-for": "Interactive work where you stay in the loop"
+   },
+   "sourceUrl": "https://aiarch.dev/agentic-ai-coding-tools"
+  },
+  {
+   "name": "CLI agents",
+   "fields": {
+    "where-it-runs": "In your terminal, on your machine",
+    "supervision": "Medium — natural-language commands, approval gates",
+    "current-examples": "Claude Code ; Codex CLI",
+    "best-for": "Multi-step tasks, git workflows, scripting the agent"
+   },
+   "sourceUrl": "https://aiarch.dev/agentic-ai-coding-tools"
+  },
+  {
+   "name": "Autonomous SWE agents",
+   "fields": {
+    "where-it-runs": "In an isolated cloud sandbox or container",
+    "supervision": "Low — fire a task, review a pull request later",
+    "current-examples": "GitHub Copilot coding agent ; OpenAI Codex (cloud); OpenHands",
+    "best-for": "Parallel, well-scoped tasks you review asynchronously"
+   },
+   "sourceUrl": "https://aiarch.dev/agentic-ai-coding-tools"
+  },
+  {
+   "name": "Hand over multi-step changes",
+   "fields": {
+    "tools-to-try": "Claude Code, Codex",
+    "why": "Both run in the terminal, in editors and in the cloud",
+    "watch-out-for": "Long tasks use up plan limits"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Work in one full editor",
+   "fields": {
+    "tools-to-try": "Grok Build (formerly Cursor), Devin Desktop (formerly Windsurf)",
+    "why": "Editor and agent manager in one app",
+    "watch-out-for": "Both changed names in 2026; check what your plan includes"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Turn GitHub issues into pull requests",
+   "fields": {
+    "tools-to-try": "GitHub Copilot",
+    "why": "You assign the issue where it already lives",
+    "watch-out-for": "Not available on GitHub Enterprise Server"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Agree on requirements before the code",
+   "fields": {
+    "tools-to-try": "Kiro",
+    "why": "It writes requirements, design and tasks first",
+    "watch-out-for": "Usage is counted in credits"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Build with Gemini models",
+   "fields": {
+    "tools-to-try": "Google Antigravity",
+    "why": "App, terminal and editor extensions on one account",
+    "watch-out-for": "Company accounts need admin approval for other vendors' models"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Use your own model keys or a local model",
+   "fields": {
+    "tools-to-try": "OpenCode, Cline",
+    "why": "Open source, many providers",
+    "watch-out-for": "You manage keys, costs and model quality"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Stay in a JetBrains IDE",
+   "fields": {
+    "tools-to-try": "Junie, GitHub Copilot, Claude Code",
+    "why": "All three work inside JetBrains IDEs",
+    "watch-out-for": "The old Junie plugin has been retired"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Build an app without a development team",
+   "fields": {
+    "tools-to-try": "Replit Agent",
+    "why": "It plans, builds and tests from a description",
+    "watch-out-for": "Have a developer check data and access before real users arrive"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Amazon Q Developer",
+   "fields": {
+    "what-changes": "IDE plugins and paid subscriptions end on 30 April 2027 ; new sign-ups are closed",
+    "what-to-do": "Move to Kiro; for Java and .NET upgrades, AWS recommends AWS Transform"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Gemini Code Assist Standard or Enterprise",
+   "fields": {
+    "what-changes": "No new purchases since 9 October 2026 ; annual plans renew until 31 January 2027, monthly plans until 31 December 2027",
+    "what-to-do": "Check your renewal date and test Antigravity"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Gemini CLI on a personal account",
+   "fields": {
+    "what-changes": "Stopped on 18 June 2026 for free, AI Pro and AI Ultra users",
+    "what-to-do": "Move to Antigravity CLI"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "A Cline account with credits",
+   "fields": {
+    "what-changes": "Credits work until 15 January 2027",
+    "what-to-do": "Switch to your own model key or ask for a refund"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  },
+  {
+   "name": "Cursor or Windsurf",
+   "fields": {
+    "what-changes": "New names; Windsurf plans and older Cursor plans keep working",
+    "what-to-do": "Compare with the new plans before you switch"
+   },
+   "sourceUrl": "https://internative.net/articles/best-agentic-ai-coding-tools-2026"
+  }
+ ]
+}
