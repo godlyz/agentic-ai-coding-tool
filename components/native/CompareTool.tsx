@@ -13,7 +13,6 @@ export default function CompareTool({ rows, t, toolHref }: { rows: CompareRow[];
   const [result, setResult] = useState<{ a: string; b: string } | null>(null);
   const [state, setState] = useState<"idle" | "error" | "success">("idle");
   const ready = Boolean(a && b);
-  const same = Boolean(a && b && a === b);
   const rowA = result ? rows.find((r) => r.key === result.a) : undefined;
   const rowB = result ? rows.find((r) => r.key === result.b) : undefined;
   const lines: { label: string; a: string; b: string }[] = rowA && rowB
@@ -22,7 +21,7 @@ export default function CompareTool({ rows, t, toolHref }: { rows: CompareRow[];
 
   function run() {
     if (!a || !b) return;
-    if (a === b) { const other = rows.find((r) => r.key !== a); if (!other) return; setB(other.key); setResult({ a, b: other.key }); setState("success"); return; }
+    if (a === b) { setResult(null); setState("error"); return; }
     setResult({ a, b }); setState("success");
   }
 
@@ -32,12 +31,12 @@ export default function CompareTool({ rows, t, toolHref }: { rows: CompareRow[];
         <Fields columns={2}>
           <Field label={t.compareA} htmlFor="ct-a">
             <select id="ct-a" name="tool-a" data-input="tool-a" data-tool-input="tool-a" value={a} onChange={(e) => { setA(e.target.value); setResult(null); setState("idle"); }}>
-              {rows.map((r) => <option key={r.key} value={r.key} disabled={r.key === b}>{r.name}</option>)}
+              {rows.map((r) => <option key={r.key} value={r.key}>{r.name}</option>)}
             </select>
           </Field>
           <Field label={t.compareB} htmlFor="ct-b">
             <select id="ct-b" name="tool-b" data-input="tool-b" data-tool-input="tool-b" value={b} onChange={(e) => { setB(e.target.value); setResult(null); setState("idle"); }}>
-              {rows.map((r) => <option key={r.key} value={r.key} disabled={r.key === a}>{r.name}</option>)}
+              {rows.map((r) => <option key={r.key} value={r.key}>{r.name}</option>)}
             </select>
           </Field>
         </Fields>
