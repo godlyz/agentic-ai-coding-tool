@@ -62,7 +62,7 @@
 .site-hero .site-tool-title { color: var(--on-accent); font-family: var(--headingFont); font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.15; margin: 0 0 .75rem; text-wrap: balance; max-width: 40ch; }
 .site-hero .site-lede { color: var(--on-accent); margin: 1rem 0 0; max-width: 70ch; font-size: 1.0625rem; }
 .site-hero .site-lede a { color: var(--on-accent); }
-.site-lede a, .site-content a, .ss-section p a { color: var(--accent); text-decoration: underline; text-underline-offset: .15em; }
+.site-lede a, .site-content a, .ss-section p a:where(:not(.ss-primary)) { color: var(--accent); text-decoration: underline; text-underline-offset: .15em; }
 .site-lede a:hover, .site-content a:hover { color: var(--secondary); }
 .site-page .ss-container > h1 { font-family: var(--headingFont); font-size: clamp(1.75rem, 3.4vw, 2.75rem); line-height: 1.12; text-wrap: balance; max-width: 24ch; margin: 1.5rem 0 1rem; }
 
@@ -162,6 +162,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
 /* Review fixes: quiet links in the tool keep the page ground, no hairlines in the FAQ,
    reading measure, and a pair heading never squeezed on a phone. */
 .site-linkbtn, .compare-tool .site-linkbtn, .tool-table .site-linkbtn { background: transparent !important; }
+.site-hero .site-linkbtn { color: var(--on-accent); }
 .site-faq details, .site-faq details summary { border: 0 !important; }
 .site-sections p, .site-lede p, .site-intro p { max-width: 82ch; }
 .site-pair h3, .site-pair h3 span, .compare-pair, .compare-pair h3 { white-space: normal; overflow-wrap: anywhere; }

@@ -197,6 +197,7 @@ async function retainedStyle(request, response, env, ctx) {
 }
 
 import { handleContact } from "./backend/contact.mjs";
+import { handleEvents } from "./backend/events.mjs";
 
 export default {
   async fetch(request, env, ctx) {
@@ -209,7 +210,7 @@ export default {
     // /api/ address is unknown: answer 404 JSON rather than a page.
     const pathname = new URL(request.url).pathname;
     if (pathname === "/api/_site/contact" || pathname.startsWith("/api/")) {
-      const api = await handleContact(request, env) ?? new Response(JSON.stringify({ ok: false, error: "not_found" }), { status: 404, headers: { "content-type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      const api = await handleContact(request, env) ?? await handleEvents(request, env) ?? new Response(JSON.stringify({ ok: false, error: "not_found" }), { status: 404, headers: { "content-type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
       const ah = new Headers(api.headers);
       ah.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
       ah.set("X-Content-Type-Options", "nosniff");
