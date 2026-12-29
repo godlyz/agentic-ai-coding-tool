@@ -115,6 +115,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
 
 .site-sections, .site-content { display: grid; gap: 2.5rem; margin-top: 2.5rem; }
 .site-sections > .ss-section, .site-content > .ss-section { max-width: 80ch; padding: 0; margin: 0; }
+.site-sections > .ss-section > .ss-container, .site-content > .ss-section > .ss-container { grid-column: 1 / -1; }
 .site-checked { color: var(--text-muted); margin: .5rem 0 0; }
 .site-faq summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
 .site-faq summary:hover { color: var(--accent); }
