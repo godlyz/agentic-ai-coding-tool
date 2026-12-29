@@ -14,7 +14,7 @@ export const toolRows: ToolRow[] = [
   { key: "opencode", name: "OpenCode", runs: "Terminal", pricing: "Free, open source; models billed by their provider, OpenCode Zen per token", free: true, source: "https://opencode.ai/zen" },
   { key: "zed", name: "Zed", runs: "Editor", pricing: "Editor free; Zed Pro $10/mo", free: true, source: "https://zed.ai/pricing" },
   { key: "jetbrains-ai", name: "JetBrains AI", runs: "Editor", pricing: "AI Free $0; AI Pro $10/user/mo; AI Ultimate $30/mo", free: true, source: "https://www.jetbrains.com/ai-website/pricing/" },
-  { key: "kimi-code", name: "Kimi Code", runs: "Terminal", pricing: "$15 a month on annual billing with Kimi Plus", free: true, source: "https://pickaidir.com/tool/kimi-k3-1-pro/" },
+  { key: "kimi-code", name: "Kimi Code", runs: "Terminal", pricing: "No free tier; $15 a month on annual billing with Kimi Plus", free: false, source: "https://pickaidir.com/tool/kimi-k3-1-pro/" },
   { key: "amp", name: "Amp", runs: "Terminal", pricing: "Hobby free, credits pay as you go; Megawatt $20/mo", free: true, source: "https://ampcode.com/docs/markdown/pricing" },
   { key: "windsurf", name: "Windsurf", runs: "Editor", pricing: "Free; Pro $20/mo; Max $200/mo", free: true, source: "https://windsurf.com/pricing" },
   { key: "cline", name: "Cline", runs: "Editor", pricing: "Free, open source; you pay your model provider's API tokens", free: true, source: "https://cline.bot/pricing" },

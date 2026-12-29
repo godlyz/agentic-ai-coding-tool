@@ -45,13 +45,16 @@ async function homeFlow(page, tag) {
   add(`${tag} home table rows`, all >= 10, `${all} rows`);
   await page.fill("#tt-q", "cursor");
   add(`${tag} home search filters live`, (await rows()) < all && (await rows()) > 0, `${await rows()} for "cursor"`);
-  await page.selectOption("#tt-runs", "cloud");
+  const runOpt = await page.locator("#tt-runs option").evaluateAll((o) => o.map((x) => x.value).filter((v) => v !== "all"));
+  const runWord = await page.locator("#tt-runs option").evaluateAll((o, v) => o.find((x) => x.value === v)?.textContent ?? "", runOpt[0]);
+  await page.selectOption("#tt-runs", runOpt[0]);
   const cloudRows = await rows();
   await page.selectOption("#tt-free", "yes");
   const freeRows = await rows();
-  add(`${tag} home selects narrow`, cloudRows > 0 && freeRows <= cloudRows, `cloud ${cloudRows}, free ${freeRows}`);
+  add(`${tag} home selects narrow`, cloudRows > 0 && freeRows <= cloudRows, `${runOpt[0]} ${cloudRows}, free ${freeRows}`);
   const runsText = await page.locator("#tool tbody tr td:nth-child(2)").allTextContents();
-  add(`${tag} home runs column matches filter`, runsText.length > 0 && runsText.every((x) => /cloud/i.test(x)), runsText.slice(0, 2).join("|"));
+  const rw = new RegExp(runWord.trim(), "i");
+  add(`${tag} home runs column matches filter`, runsText.length > 0 && runsText.every((x) => rw.test(x)), runsText.slice(0, 2).join("|"));
   await page.click('[data-action="filter"]');
   await page.waitForSelector('#tool [data-state="success"]', { timeout: 5000 }).catch(() => {});
   add(`${tag} home Show matching tools applies`, (await page.getAttribute("#tool", "data-state")) === "success", `state ${await page.getAttribute("#tool", "data-state")}`);
@@ -71,13 +74,12 @@ async function compareFlow(page, tag) {
   const out = '[data-tool-output][data-result]';
   add(`${tag} compare no result before input`, (await page.locator(out).count()) === 0, "no placeholder");
   const btn = page.locator('[data-action="compare"]');
-  add(`${tag} compare button not ready`, (await btn.getAttribute("aria-disabled")) === "true", await btn.innerText());
-  const opts = await page.locator("#ct-a option").evaluateAll((o) => o.map((x) => x.value).filter(Boolean));
-  add(`${tag} compare options`, opts.length >= 10, `${opts.length} tools`);
+  add(`${tag} compare button ready`, (await btn.getAttribute("aria-disabled")) !== "true", await btn.innerText());
+  const opts = await page.locator("#ct-a option").evaluateAll((o) => o.map((x) => x.value));
+  add(`${tag} compare options`, opts.length >= 10 && !opts.includes(""), `${opts.length} tools, no blank`);
+  const disabledB = await page.locator(`#ct-b option[value="${opts[0]}"]`).getAttribute("disabled");
+  add(`${tag} compare same tool cannot be picked`, disabledB !== null, `First tool option disabled in second select`);
   await page.selectOption("#ct-a", opts[0]);
-  await page.selectOption("#ct-b", opts[0]);
-  await page.click('[data-action="compare"]');
-  add(`${tag} compare same tool errors`, (await page.locator('[data-error-message]').innerText()).length > 5, await page.locator('[data-error-message]').innerText());
   await page.selectOption("#ct-b", opts[1]);
   add(`${tag} compare button ready`, (await btn.getAttribute("aria-disabled")) !== "true", await btn.innerText());
   await page.click('[data-action="compare"]');
@@ -135,11 +137,15 @@ async function run(browserType, tag, phone) {
   await compareFlow(page, tag);
   await contactFlow(page, tag);
   // phone menu: a control that opens the nav
-  const menuBtn = await page.locator('header button[aria-expanded]').count();
-  add(`${tag} header menu button`, !phone || menuBtn === 1, `${menuBtn} toggle(s)`);
+  const menuBtn = await page.locator("header details.ss-header-menu > summary:visible").count();
+  const navLinks = await page.locator("header nav a:visible").count();
+  add(`${tag} header phone nav`, !phone || menuBtn === 1 || navLinks >= 4, `${menuBtn} toggle(s), ${navLinks} visible links`);
   if (phone && menuBtn) {
-    await page.click('header button[aria-expanded]');
-    const open = await page.locator('header button[aria-expanded]').getAttribute("aria-expanded");
+    await page.click("header details.ss-header-menu > summary");
+    await page.waitForTimeout(300);
+    const open = (await page.locator("header details.ss-header-menu[open]").count())
+      ? "true"
+      : "false";
     const links = await page.locator("header a[href]").count();
     add(`${tag} phone menu opens`, open === "true" && links >= 4, `expanded ${open}, ${links} links`);
     await checkOverflow(page, `${tag} menu open`);

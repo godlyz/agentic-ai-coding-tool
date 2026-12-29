@@ -18,6 +18,7 @@ export default function ToolTable({ rows, t, language }: { rows: ToolRowView[]; 
   const [free, setFree] = useState("any");
   const [applied, setApplied] = useState<{ q: string; runs: string; free: string } | null>(null);
   const [state, setState] = useState<"idle" | "working" | "success">("idle");
+  const runOptions = useMemo(() => [...new Set(rows.map((r) => r.runs.toLowerCase()))].map((v) => [v, RUNS(t)[v] ?? v] as const), [rows, t]);
   const needle = q.trim().toLowerCase();
   const live = useMemo(() => rows.filter((r) => {
     if (applied) {
@@ -54,7 +55,7 @@ export default function ToolTable({ rows, t, language }: { rows: ToolRowView[]; 
           <Field label={t.toolRuns} htmlFor="tt-runs">
             <select id="tt-runs" name="runs" data-input="runs" data-tool-input="runs" value={runs} onChange={(e) => { setRuns(e.target.value); setApplied(null); setState("idle"); }}>
               <option value="all">{t.anyRuns}</option>
-              {Object.entries(RUNS(t)).map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+              {runOptions.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
             </select>
           </Field>
           <Field label={t.toolFree} htmlFor="tt-free">

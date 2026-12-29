@@ -70,6 +70,7 @@ const primary = {
   contactSent: "Message sent. Thank you.",
   contactFailed: "Your message could not be sent. Try again.",
   contactOffline: "The form needs a connection. Check it and try again.",
+  contactEmailInvalid: "Enter a valid email address, or leave the field empty.",
   contactReady: "The message goes to the site's owner.",
   // Section furniture
   onThisPage: "On this page",

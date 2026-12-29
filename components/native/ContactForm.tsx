@@ -9,15 +9,16 @@ export default function ContactForm({ t }: { t: UiStrings }) {
   const [topic, setTopic] = useState("price");
   const [message, setMessage] = useState("");
   const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<"" | "sent" | "empty" | "failed" | "offline">("");
+  const [status, setStatus] = useState<"" | "sent" | "empty" | "badmail" | "failed" | "offline">("");
   const [sending, setSending] = useState(false);
   const state = sending ? "working" : status === "sent" ? "success" : status ? "error" : "idle";
-  const line = status === "sent" ? t.contactSent : status === "empty" ? t.contactEmpty : status === "failed" ? t.contactFailed : status === "offline" ? t.contactOffline : "";
+  const line = status === "sent" ? t.contactSent : status === "empty" ? t.contactEmpty : status === "badmail" ? t.contactEmailInvalid : status === "failed" ? t.contactFailed : status === "offline" ? t.contactOffline : "";
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (sending) return;
     if (!message.trim()) { setStatus("empty"); return; }
+    if (email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) { setStatus("badmail"); return; }
     setSending(true); setStatus("");
     try {
       const res = await fetch("/api/_site/contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ topic, message, email, path: window.location.pathname }) });
@@ -31,7 +32,7 @@ export default function ContactForm({ t }: { t: UiStrings }) {
   }
 
   return (
-    <section id="tool" aria-label={t.contactLabel} className="contact-form" data-capability="contact-message" data-operation="contact-message" data-state={state} data-error={state === "error" ? (status === "empty" ? "empty_message" : "send_failed") : undefined} data-shipsite-manual-tasks="">
+    <section id="tool" aria-label={t.contactLabel} className="contact-form" data-capability="contact-message" data-operation="contact-message" data-state={state} data-error={state === "error" ? (status === "empty" ? "empty_message" : status === "badmail" ? "invalid_email" : "send_failed") : undefined} data-shipsite-manual-tasks="">
       <form data-shipsite-contact="" onSubmit={submit} noValidate>
         <Field label={t.contactTopic} htmlFor="cf-topic">
           <select id="cf-topic" name="topic" data-input="topic" data-tool-input="topic" value={topic} onChange={(e) => { setTopic(e.target.value); setStatus(""); }}>
@@ -47,7 +48,8 @@ export default function ContactForm({ t }: { t: UiStrings }) {
         {state === "error" && status === "empty" ? <p className="site-error" role="alert" data-error-message="">{t.contactEmpty}</p> : null}
         <Field label={t.contactEmail} htmlFor="cf-email">
           <p className="site-fieldnote site-fieldhint">{t.contactEmailOptional}</p>
-          <input id="cf-email" name="email" type="email" data-input="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+          <input id="cf-email" name="email" type="email" data-input="email" value={email} aria-invalid={status === "badmail" || undefined} aria-describedby="cf-mail-note" onChange={(e) => { setEmail(e.target.value); if (status === "badmail") setStatus(""); }} />
+          {status === "badmail" ? <p id="cf-mail-note" className="site-error" role="alert" data-error-message="">{t.contactEmailInvalid}</p> : null}
         </Field>
         <PrimaryAction type="submit" onClick={() => undefined} data-action="send" aria-busy={sending}>
           {sending ? t.contactSending : t.contactSend}

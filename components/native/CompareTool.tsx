@@ -8,8 +8,8 @@ import { READ_LABEL } from "../../lib/prices";
 export type CompareRow = { key: string; name: string; where: string; pricing: string; free: string; url?: string };
 
 export default function CompareTool({ rows, t, toolHref }: { rows: CompareRow[]; t: UiStrings; toolHref: string }) {
-  const [a, setA] = useState("");
-  const [b, setB] = useState("");
+  const [a, setA] = useState(rows[0]?.key ?? "");
+  const [b, setB] = useState(rows[1]?.key ?? "");
   const [result, setResult] = useState<{ a: string; b: string } | null>(null);
   const [state, setState] = useState<"idle" | "error" | "success">("idle");
   const ready = Boolean(a && b);
@@ -22,7 +22,7 @@ export default function CompareTool({ rows, t, toolHref }: { rows: CompareRow[];
 
   function run() {
     if (!a || !b) return;
-    if (a === b) { setState("error"); setResult(null); return; }
+    if (a === b) { const other = rows.find((r) => r.key !== a); if (!other) return; setB(other.key); setResult({ a, b: other.key }); setState("success"); return; }
     setResult({ a, b }); setState("success");
   }
 
@@ -32,14 +32,12 @@ export default function CompareTool({ rows, t, toolHref }: { rows: CompareRow[];
         <Fields columns={2}>
           <Field label={t.compareA} htmlFor="ct-a">
             <select id="ct-a" name="tool-a" data-input="tool-a" data-tool-input="tool-a" value={a} onChange={(e) => { setA(e.target.value); setResult(null); setState("idle"); }}>
-              <option value="">{t.pickTool}</option>
-              {rows.map((r) => <option key={r.key} value={r.key}>{r.name}</option>)}
+              {rows.map((r) => <option key={r.key} value={r.key} disabled={r.key === b}>{r.name}</option>)}
             </select>
           </Field>
           <Field label={t.compareB} htmlFor="ct-b">
             <select id="ct-b" name="tool-b" data-input="tool-b" data-tool-input="tool-b" value={b} onChange={(e) => { setB(e.target.value); setResult(null); setState("idle"); }}>
-              <option value="">{t.pickTool}</option>
-              {rows.map((r) => <option key={r.key} value={r.key}>{r.name}</option>)}
+              {rows.map((r) => <option key={r.key} value={r.key} disabled={r.key === a}>{r.name}</option>)}
             </select>
           </Field>
         </Fields>

@@ -180,3 +180,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
   .ss-scroll > table td, .ss-scroll > table th { white-space: normal; }
   .ss-scroll > table td:first-child, .ss-scroll > table th:first-child { min-width: 9rem; }
 }
+
+/* the result table scrolls inside its own box so the whole loop sits on the first screen */
+.tool-table .ss-scroll { max-height: min(34vh, 22rem); overflow: auto; }
+@media (max-width: 640px) {
+  .tool-table .ss-scroll { max-height: 34vh; }
+  .contact-form textarea { height: 7rem; min-height: 7rem; }
+}
