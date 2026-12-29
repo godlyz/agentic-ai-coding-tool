@@ -43,9 +43,9 @@ export default function CompareTool({ rows, t, toolHref }: { rows: CompareRow[];
             </select>
           </Field>
         </Fields>
-        <PrimaryAction onClick={run} aria-disabled={!ready} data-action="compare">
+        <div className="capability-actions"><PrimaryAction onClick={run} aria-disabled={!ready} data-action="compare" data-jtbd-action="compare" className="primary">
           {ready ? t.compareAction : t.compareHint}
-        </PrimaryAction>
+        </PrimaryAction></div>
         {state === "error" ? <p className="site-error" role="alert" data-error-message="">{t.sameTool}</p> : null}
       </div>
       {rowA && rowB ? (

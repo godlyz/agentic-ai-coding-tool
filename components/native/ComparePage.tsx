@@ -8,7 +8,7 @@ import { uiStringsFor } from "../../lib/ui-strings";
 export default function ComparePage({ route, content, config }: NativeRouteProps) {
   const language = config.language;
   const t = uiStringsFor(language);
-  const rows = toolRows.map((r) => ({ key: r.key, name: r.name, where: r.runs, pricing: r.pricing, free: r.free ? t.yes : t.no }));
+  const rows = toolRows.map((r) => ({ key: r.key, name: r.name, where: r.runs, pricing: r.pricing, free: r.freeNote ?? (r.free ? t.yes : t.no) }));
   const sections = sectionsOf(content, language);
   return (
     <PageTop config={config} currentPath={route.path}>

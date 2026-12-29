@@ -158,3 +158,23 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
 }
 .site-legal-body { margin: 0; padding: 0; min-inline-size: 0; }
 .site-legal-body > :first-child { margin-block-start: 0; }
+
+/* Review fixes: quiet links in the tool keep the page ground, no hairlines in the FAQ,
+   reading measure, and a pair heading never squeezed on a phone. */
+.site-linkbtn, .compare-tool .site-linkbtn, .tool-table .site-linkbtn { background: transparent !important; }
+.site-faq details, .site-faq details summary { border: 0 !important; }
+.site-sections p, .site-lede p, .site-intro p { max-width: 82ch; }
+.site-pair h3, .site-pair h3 span, .compare-pair, .compare-pair h3 { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .site-pair h3, .compare-pair h3 { font-size: 1.05rem; }
+  .contact-form select { font-size: 1rem; text-overflow: ellipsis; }
+}
+.compare-result .compare-pair, .compare-result p { display: block; width: 100%; max-width: none; white-space: normal; }
+.compare-result .compare-pair span { display: inline; white-space: normal; }
+
+/* Three-column copy tables scroll inside their own box on a phone instead of squeezing the first column. */
+@media (max-width: 40rem) {
+  .site-content .ss-scroll > table, .ss-scroll > table:has(th:nth-child(3)) { min-width: 34rem; }
+  .ss-scroll > table td, .ss-scroll > table th { white-space: normal; }
+  .ss-scroll > table td:first-child, .ss-scroll > table th:first-child { min-width: 9rem; }
+}
