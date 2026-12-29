@@ -22,7 +22,7 @@ export default function PricesPage({ route, content, config }: NativeRouteProps)
           {tableSection ? (
             <section id="price-table" className="ss-section site-prices-first" aria-labelledby="price-table-h">
               <h2 id="price-table-h">{tableSection.title}</h2>
-              {tableSection.body ? <p><RichTextSafe text={tableSection.body} /></p> : null}
+              {tableSection.body ? <p><RichText text={tableSection.body} /></p> : null}
               {tableSection.table ? <DataTable table={tableSection.table} /> : null}
             </section>
           ) : null}
@@ -47,10 +47,3 @@ export default function PricesPage({ route, content, config }: NativeRouteProps)
   );
 }
 
-function RichTextSafe({ text }: { text: string }) {
-  return <span dangerouslySetInnerHTML={{ __html: mdInline(text) }} />;
-}
-function mdInline(text: string) {
-  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  return esc(text).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
-}
