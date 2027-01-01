@@ -5,7 +5,7 @@ export const READ_DATE = "2026-12-29";
 export const READ_LABEL = "29 Dec 2026";
 export const toolRows: ToolRow[] = [
   { key: "claude-code", name: "Claude Code", runs: "Terminal", pricing: "Paid subscription: Pro $20/mo; Max $100–$200/mo", free: false, freeNote: "Subscription only", source: "https://www.anthropic.com/pricing" },
-  { key: "cursor", name: "Cursor", runs: "Editor", pricing: "Hobby free; Pro $20/mo; Pro+ $60/mo", free: true, source: "https://cursor.com/pricing" },
+  { key: "cursor", name: "Cursor", runs: "Editor", pricing: "Hobby free; Pro $20/mo; Pro+ $60/mo", free: true, freeNote: "Free tier with paid plans", source: "https://cursor.com/pricing" },
   { key: "gemini-cli", name: "Gemini CLI", runs: "Terminal", pricing: "Free with a Google account; Google AI Pro $19.99/mo for more", free: true, source: "https://ai.google.dev/gemini-api/docs/pricing" },
   { key: "codex", name: "Codex", runs: "Terminal", pricing: "Limited use in ChatGPT Free; Plus $20/mo; Pro $200/mo", free: true, source: "https://openai.com/chatgpt/pricing/" },
   { key: "github-copilot", name: "GitHub Copilot", runs: "Editor", pricing: "Free; Pro $10/user/mo; Pro+ $39/user/mo", free: true, source: "https://github.com/features/copilot/plans" },

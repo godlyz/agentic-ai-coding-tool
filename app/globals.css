@@ -120,6 +120,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
 .site-faq summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
 .site-faq summary:hover { color: var(--accent); }
 .site-closing { margin-top: 3rem; }
+.site-cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-s, 0.75rem); margin-top: var(--space-m, 1.5rem); }
+.site-related-note { margin-top: var(--space-m, 1.5rem); color: var(--text-muted, inherit); }
 
 @media (max-width: 700px) {
   .site-hero { margin-left: -1rem; margin-right: -1rem; border-radius: 0; }

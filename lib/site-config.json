@@ -210,6 +210,17 @@
       "copyContractRef": "copy:5fcd545fab76f1d98614f5c1de9b736b6d5555e56d40ffd32888c4a32d467287",
       "verdict": "not_applicable",
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/price-changes/",
+      "contentKey": "price-changes",
+      "role": "article",
+      "title": "AI Coding Tool Price Changes 2026: What Changed",
+      "description": "What changed for GitHub Copilot, Cursor and Windsurf in 2026: each change with the date it was verified and its source, plus how to check a price change yourself.",
+      "index": true,
+      "navLabel": "Price changes",
+      "lastModified": "2027-01-01",
+      "canonical": "/price-changes/"
     }
   ],
   "nav": [
@@ -241,6 +252,10 @@
         {
           "label": "Compare",
           "href": "/compare/"
+        },
+        {
+          "label": "Price changes",
+          "href": "/price-changes/"
         }
       ]
     }
@@ -1032,7 +1047,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1222,6 +1236,10 @@
         {
           "label": "Prices",
           "href": "/prices/"
+        },
+        {
+          "label": "Price changes",
+          "href": "/price-changes/"
         }
       ]
     },

@@ -11,6 +11,7 @@ import CookiesPage from "./CookiesPage";
 import PricesPage from "./PricesPage";
 import PrivacyPage from "./PrivacyPage";
 import TermsPage from "./TermsPage";
+import PriceChangesPage from "./PriceChangesPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -30,5 +31,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/prices/": PricesPage,
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
+  "/price-changes/": PriceChangesPage,
 };
 
