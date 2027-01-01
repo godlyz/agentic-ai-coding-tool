@@ -22,6 +22,9 @@ export default function ComparePage({ route, content, config }: NativeRouteProps
           <div className="site-sections">
             {sections}
           </div>
+          <p className="site-related-note">
+            Prices moved in 2026: read <a href="/price-changes/">what changed for GitHub Copilot, Cursor and Windsurf</a>, each change dated when it was verified.
+          </p>
           {content.faq?.length ? (
             <section className="ss-section site-faq-section" aria-labelledby="faq-h">
               <h2 id="faq-h">{t.faqTitle}</h2>

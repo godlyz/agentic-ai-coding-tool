@@ -1,0 +1,128 @@
+{
+  "title": "AI Coding Tool Price Changes 2026: What Changed",
+  "description": "What changed for GitHub Copilot, Cursor and Windsurf in 2026: each change with the date it was verified and its source, plus how to check a price change yourself.",
+  "h1": "AI Coding Tool Price Changes in 2026: Copilot, Cursor, Windsurf",
+  "heroText": "For years, AI coding tool price changes were a quiet yearly nudge. In 2026 they rebuilt the bill itself. From 1 June 2026, GitHub Copilot replaced premium requests with GitHub AI Credits while keeping its base prices at $10 for Pro and $19 per user for Business. Late in the year, Cursor retired its $20 Pro plan and began selling the product as Grok Build on new tiers. And on 2 June 2026, Windsurf was renamed Devin Desktop, restructured its credits and lifted its entry price to $20 a month. The direction is shared: away from a fixed seat you can budget, toward usage-based billing where the sticker price is only the entrance. This page is a dated change log, not a freshness promise. Every entry carries the day it was verified and the source it was read on, plus the method to re-check any of them yourself against the vendor's own plan page. For figures as they stand right now, the current overview lives at [/prices/](/prices/) and side-by-side checks at [/compare/](/compare/).",
+  "ctas": [
+    {
+      "label": "See today's prices",
+      "href": "/prices/",
+      "primary": true
+    },
+    {
+      "label": "Compare two tools side by side",
+      "href": "/compare/"
+    },
+    {
+      "label": "Browse the full tool table",
+      "href": "/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-2026",
+      "title": "Why 2026 changed the shape of the bill",
+      "body": "Pricing in this category spent years shaped like software seats: one number per person per month, identical for the developer who asks for two completions a day and the one who runs an agent all afternoon. That shape stopped matching what the tools cost to run. Every agentic request burns tokens on someone else's model, and an agent that plans, edits and tests burns far more than an autocomplete. In 2026 the three most-watched vendors each responded by rebuilding how they charge — not through one shared decision, but each on its own date, in its own way. The result is that AI coding tool price changes now arrive as structural shifts rather than cent-by-cent adjustments, and a page that only promises 'updated weekly' can go quietly stale between updates. A dated log does something a freshness badge cannot: it shows its own age. When each entry names the day it was verified and the page it was read on, you can tell at a glance whether the figure still deserves your trust. This site re-verifies every listed price weekly and writes the change here when one is found; the rest of this page records what 2026 changed, what the new billing model means for your invoice, and how to run the same check yourself.",
+      "items": [
+        {
+          "title": "The sticker price became an entrance",
+          "body": "In every change logged below, the headline monthly number still exists, but it now buys an allowance rather than unlimited work. Crossing the allowance is where the bill starts to move, so the entry price answers a smaller question than it used to."
+        },
+        {
+          "title": "The billing unit changed name and shape",
+          "body": "Premium requests gave way to GitHub AI Credits, Windsurf restructured its credits under a new name, and Cursor introduced new tiers around a retired plan. When the unit changes, old comparisons stop working: requests and credits are not the same currency, and an article quoting last year's unit is comparing nothing."
+        },
+        {
+          "title": "Included features became the quiet differentiator",
+          "body": "What stays inside the base price now matters as much as the price itself. Two tools with the same entry figure can behave very differently across a month, depending on which kinds of work still come included and which start drawing on the meter."
+        }
+      ]
+    },
+    {
+      "id": "the-log",
+      "title": "The 2026 change log",
+      "body": "Three structural AI coding tool price changes define the year, each logged below with the date it was verified and a link to the primary source it was read on. The rules of this log are simple: one dated entry per change, verified on the vendor's own plan page rather than a blog summary, and each fact stated once. If a vendor's page and an entry here ever disagree, the entry is re-checked, corrected and given a new date — the log keeps its history rather than overwriting it.",
+      "items": [
+        {
+          "title": "1 June 2026 — GitHub Copilot moves to usage-based billing",
+          "body": "From 1 June 2026, Copilot's premium requests were replaced by GitHub AI Credits, a metered balance that usage draws down. The base prices stayed where they were: Pro at $10 a month and Business at $19 per user per month. What changed is not the entry number but what happens once the credits are gone. Verified against [GitHub's own plan page](https://github.com/features/copilot/plans) on 1 June 2026, the day the switch took effect."
+        },
+        {
+          "title": "Late 2026 — Cursor retires the $20 Pro plan and relaunches as Grok Build",
+          "body": "By late 2026, Cursor's $20 Pro plan — for two years the most-cited figure in the category — had been retired, and the product is sold as Grok Build on new plan tiers. Anyone comparing against an article that still quotes $20 Pro is reading a price that no longer exists. Verified against [Cursor's own plan page](https://cursor.com/pricing) in late 2026, when the relaunch appeared there."
+        },
+        {
+          "title": "2 June 2026 — Windsurf becomes Devin Desktop and lifts its entry price",
+          "body": "On 2 June 2026, Windsurf was renamed Devin Desktop and restructured its credits, raising the entry price to $20 a month. The rename matters as much as the number: a page about Windsurf pricing now describes a product that no longer sells under that name, which is exactly how stale articles multiply. Verified against [the product's own plan page](https://windsurf.com/pricing) on 2 June 2026."
+        }
+      ]
+    },
+    {
+      "id": "what-usage-based-means",
+      "title": "What usage-based billing means for your bill",
+      "body": "Usage-based billing changes who pays what, and by how much. Under a flat seat, the bill was a known quantity: $19 per user meant $95 for five developers, whatever they did with it. Under the 2026 model, the number on the plan page is the floor, not the bill. You pay the plan price, the plan grants you an allowance of the vendor's unit — credits, in Copilot's and Devin Desktop's case — and the work you do draws that allowance down. Three consequences follow, and they apply to any vendor that makes this move, not only the three logged above.",
+      "items": [
+        {
+          "title": "The sticker price is now a floor",
+          "body": "The plan price is what you pay to walk in. Whether your month costs exactly that or more depends entirely on how far your work goes past the included allowance, which no plan page can predict for you."
+        },
+        {
+          "title": "Heavy users pay more — budget from your own volume",
+          "body": "For anyone tracking AI coding tool price changes, the practical question is not the new number but your own usage. A developer running an agent all afternoon can draw down a credit balance far faster than a flat seat would have cost, while a light user may never touch the meter. Estimate your weekly agentic requests before judging whether a plan got cheaper or dearer."
+        },
+        {
+          "title": "Completions often stay included",
+          "body": "The meter does not usually run on everything. Editor completions and small asks commonly remain inside the base plan even after the shift to credits, with the heaviest draw coming from agentic work that plans, edits and tests. Read each vendor's included list rather than assuming — it is where the real difference between plans now hides."
+        }
+      ]
+    },
+    {
+      "id": "check-it-yourself",
+      "title": "How to check a price change yourself",
+      "body": "You do not need to take this log's word for any of it. The check takes minutes and is the same method this site uses for verification. First, read the vendor's own plan page — not a blog post, not a directory, the page the vendor itself publishes, because that is the only source that changes at the moment the price does. Second, note the date you read it: an undated price is a rumour, a dated one is evidence. Third, compare the usage unit before comparing the number — credits, requests and seats measure different things, and a figure that looks higher under a new unit can be cheaper for your usage. The worked example below is editable in the sense that the same three steps work for any vendor: swap in a different plan page and nothing else about the method changes.",
+      "items": [
+        {
+          "title": "Worked example: checking Copilot Business today",
+          "body": "Input: open [github.com/features/copilot/plans](https://github.com/features/copilot/plans) signed out, so you see the public plans rather than an account-specific view. Check: the per-user monthly figure and the credit system that replaced premium requests. Output, as read on 1 June 2026: Business at $19 per user per month, billed against GitHub AI Credits. Cross-check: the same figure on this site's Copilot entry at [/prices/](/prices/). Limitations: prices can vary by region, a cached page can show an older plan, and vendors change pages without notice — so a check is only true for the date it was made, which is why the date goes in your notes."
+        },
+        {
+          "title": "What a single check cannot tell you",
+          "body": "A plan page shows today, not the trend. It cannot tell you that an allowance shrank, that a plan was renamed, or that a billing unit was swapped — those are exactly the facts a dated log preserves. Pair your check with the change history: the side-by-side view at [/compare/](/compare/) shows two tools as they read today, and this page shows how they got here."
+        },
+        {
+          "title": "When your check and the log disagree",
+          "body": "Start with the ordinary explanations: a regional price, a logged-in plan view, a cached page. Re-read the vendor's plan page signed out and in a fresh session. If the figure still differs from the entry here, note the URL and the date and send both through the [contact page](/contact/) — the entry is re-checked against the vendor's page, corrected if needed, and the correction carries its own new date. That loop is the log's only claim to accuracy, and it is the same one you just ran by hand."
+        }
+      ]
+    },
+    {
+      "id": "todays-numbers",
+      "title": "Where to find today's numbers",
+      "body": "A change log answers what happened and when; it is deliberately not where you go for the figure to put in a budget spreadsheet today. For that, the current pricing overview at [/prices/](/prices/) lists every tool's plans, free tier and limits with the date each detail was last read, and the comparison at [/compare/](/compare/) puts any two side by side, verified figure against verified figure — the same working table you can filter from the [home page](/). Read this page to understand how 2026 rebuilt the bill; read those to decide what to pay this month."
+    },
+    {
+      "id": "when-a-vendor-page-disagrees",
+      "title": "When the vendor's page and everything else disagree",
+      "body": "Sooner or later you will hit the case this log was built for: a blog post, an AI answer or a colleague quotes one figure, and the vendor's own plan page shows another. The order of trust is fixed — the vendor's current plan page first, a dated source second, an undated article last. If an article carries no date at all, treat the figure as decoration rather than evidence.\n\nIf this log and the vendor's page disagree, look at the verified date on the entry first. If that date is recent, re-read the vendor page carefully: mid-rename products sometimes show both plans at once, and the live one is wherever the sign-up flow actually takes you. If the date looks stale, the change may be real and simply not logged yet; note what you saw, with the date you saw it, and treat your own reading as the fresher record. To see how two tools' usage units stack up against each other, run a side-by-side check on [/compare/](/compare/).\n\nTwo traps catch most people. First, a product that has been renamed keeps its old name alive in search results, cached pages and third-party tables, so searching the old name returns confidently written pages about a plan that no longer exists. Second, unit mix-ups: credits, requests and seats are not interchangeable, so a figure quoted in one unit cannot be checked against a page that prices in another."
+    },
+    {
+      "id": "limits-of-this-log",
+      "title": "What this change log deliberately does not do",
+      "body": "Anyone tracking ai coding tool price changes needs to know what a change log cannot do, and this one is explicit about its limits.\n\nIt records what has been verified, not what has been rumoured. A report of a coming change waits until it can be checked against the vendor's own page; nothing enters the log on the strength of a screenshot or a forum thread. That means the log can lag reality: a change made just after a re-check sits invisible until the next scheduled pass, and a change announced but not yet live on the vendor's page is not logged as if it were.\n\nIt covers the tools this site maintains pages for, not every product on the market. If yours is missing, the check described above still works — it just runs on your own time.\n\nIt also records one reading, in one region and currency, of the vendor's public page at one moment. Regional pricing, currency conversion and enterprise-only terms can differ from what was read, and the log does not attempt to reconcile every variant. Where a vendor's page and this record disagree, the vendor's page is the current truth; the log's job is to catch up on its next re-check."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I trust a price listed on this site?",
+      "answer": "Only as far as its verified date, and we say so rather than pretend otherwise. Every figure carries the day it was read and the page it came from, and prices are re-verified weekly. But a vendor can change a plan any day without notice, so a figure is a trustworthy record of its date, not a guarantee of today. For a purchase decision, re-check the vendor's plan page the same day you buy — the method on this page takes minutes."
+    },
+    {
+      "question": "How often is this change log updated?",
+      "answer": "Prices across the site are re-checked weekly, and when a check finds a change, an entry goes up here with the date it was verified and its source. Weeks where nothing changed add nothing to the log — an empty week is reported by absence, not by a fake update."
+    },
+    {
+      "question": "Did every AI coding tool move to usage-based billing in 2026?",
+      "answer": "No. The three logged on this page did, and they are the changes most developers will meet first. Several other tools in the table still sell flat subscriptions with no usage meter at all, which after 2026 is itself a decision worth noticing: a flat seat now means predictability that the credit-based plans no longer offer. Filter the [home table](/) by pricing model to see which is which."
+    }
+  ]
+}

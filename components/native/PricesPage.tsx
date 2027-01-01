@@ -33,6 +33,9 @@ export default function PricesPage({ route, content, config }: NativeRouteProps)
           <div className="site-sections">
             {rest.map((section) => <CopySection key={section.id} section={section} language={language} />)}
           </div>
+          <p className="site-related-note">
+            What today's plans replaced: read the <a href="/price-changes/">2026 price change log for GitHub Copilot, Cursor and Windsurf</a>.
+          </p>
           {content.faq?.length ? (
             <section className="ss-section site-faq-section" aria-labelledby="faq-h">
               <h2 id="faq-h">{t.faqTitle}</h2>
