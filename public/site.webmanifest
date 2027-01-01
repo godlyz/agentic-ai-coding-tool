@@ -1,0 +1,16 @@
+{
+  "name": "Agentic AI Coding Tool",
+  "short_name": "Agentic AI Coding Tool",
+  "description": "Compare agentic AI coding tools by price, free tier and where they run. Every price carries its verification date and source. No sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#edf1ee",
+  "theme_color": "#edf1ee",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

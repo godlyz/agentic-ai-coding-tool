@@ -1,0 +1,1251 @@
+{
+  "title": "Agentic AI Coding Tool",
+  "description": "Compare agentic AI coding tools by price, free tier and where they run. Every price carries its verification date and source. No sign-up.",
+  "brandName": "Agentic AI Coding Tool",
+  "domain": "agentic-ai-coding-tool.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Agentic AI Coding Tool: Compare Prices, Limits & Free Tiers",
+      "description": "Agentic AI Coding Tool compares agentic coding tools by where they run, pricing plans and free tier. Every row shows the date it was read and its source. No sign-up.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "tool",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "80d977b5894a45a1a87fd2c212177a57bf07e6b55c2d070937744c2071c8e3ed",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:e5ab395ba2585726bc4ade2a90fca6ce0f5f7b877ebdf6599ed955bc42070660",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/compare/",
+      "contentKey": "compare",
+      "title": "Agentic Coding Tools Comparison: Compare Two Side by Side",
+      "description": "Agentic AI Coding Tool puts any two agentic coding tools side by side: where each runs, pricing plans, free tier and limits, with the date each detail was read. Free, no sign-up.",
+      "index": true,
+      "canonical": "/compare/",
+      "navLabel": "Compare",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/compare/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b400245acfed28ed7986fe5b01da8f378f1d0daf31c991361613d86594f26836",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e7d6c7ea6c31f036d7440039c2c79e0e01db64f91997945a8c2ca2a5538ec102",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/prices/",
+      "contentKey": "prices",
+      "title": "Agentic AI Coding Tool Prices: Plans, Seats & Free Tiers",
+      "description": "See what Claude Code, GitHub Copilot and Devin plans cost, per seat or flat, with their usage limits and free tiers, read from each vendor's own pricing page.",
+      "index": true,
+      "canonical": "/prices/",
+      "navLabel": "Prices",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/prices/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "e8e40889032d934abc3f884d713829b7bc4820b357d711a1162658971fbbf31f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:9a3202e351442a6f77bc394bc81a4982b744e6c91054cd52d0623e4cad494f60",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Agentic AI Coding Tool Contact: Report a Price or a Missing Tool",
+      "description": "Write to the owner of Agentic AI Coding Tool through the contact form about a price or usage limit that looks wrong, a tool that is missing, or a privacy request.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "39c25fe6c697cf01c30673177d267c6277b8703fb1f7530d40c4ac230b4400de",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d6ee33d83ce8f775c21a32544fba73119eaa0b147309eeafd66d9f314b020f19",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Agentic AI Coding Tool Privacy Policy",
+      "description": "What Agentic AI Coding Tool keeps when you write through the contact form, what it does not collect, and how to ask for a message to be deleted.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b977211eddc1de07426847a7965dac9514156e21a048ee3e9ff11b7033bd3c56",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5c9a0e4f3da6d8e30610e5a2e089209e4630d47169491d2197724169fbdd24d0",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Agentic AI Coding Tool Terms of Use",
+      "description": "The rules for using Agentic AI Coding Tool: an independent information site with no accounts, no warranty on vendors' prices, and your dealings with vendors under their terms.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b0f4e0f6bf7c7d2ee73faeb574325953dc7f03ac12166bbcf30873d2abb520cb",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c5a1db6a0f95b77b8875101eb3f5773f48f2056adc998c014824dd6c9bcbf9a5",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Agentic AI Coding Tool Cookie Policy",
+      "description": "Which cookies Agentic AI Coding Tool sets, why the site has no advertising or analytics cookies, and how to remove the one cookie it may store.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Agentic AI Coding Tool Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "03ce8f50a96bbbd91e5d07697c3dab8014fddb7de70c4f4169de1374ba9e0561",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5fcd545fab76f1d98614f5c1de9b736b6d5555e56d40ffd32888c4a32d467287",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Compare",
+      "href": "/compare/"
+    },
+    {
+      "label": "Prices",
+      "href": "/prices/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "navGroups": [
+    {
+      "label": "Guides",
+      "items": [
+        {
+          "label": "Prices",
+          "href": "/prices/"
+        },
+        {
+          "label": "Compare",
+          "href": "/compare/"
+        }
+      ]
+    }
+  ],
+  "navMore": [],
+  "design": {
+    "background": "#edf1ee",
+    "surface": "#ffffff",
+    "text": "#15201c",
+    "accent": "#0e6b57",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "One content edge for header, sections and footer; the first",
+    "navigationModel": "Four header links (Home, Compare, Prices, Contact) ranked by",
+    "heroComposition": "One compact h1 line in white on a deep green field; directly",
+    "radiusFamily": "8px controls and chips, 14px tool card",
+    "buttonGeometry": "Flat filled rounded rectangle, 44px tall, sentence case verb",
+    "surfaceTreatment": "A surface is its fill one tone step from the ground; no outl",
+    "backgroundTexture": "None; the ground is flat.",
+    "dataDisplay": "Tables with tabular figures, muted headers, a pale green sta",
+    "iconLanguage": "No icon set; only the drawn select arrow and the brand mark.",
+    "sectionSequence": [
+      "headline-and-filterable-table-on-the-green-field",
+      "lede-and-the-list-s-provenance",
+      "five-checks-in-order",
+      "why-the-read-date-matters-three-dated-examples",
+      "back-to-the-table",
+      "questions-that-remain"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "filtered rows fade and collapse in 120ms",
+      "the count line updates in place"
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 82,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#edf1ee",
+      "surface": "#ffffff",
+      "text": "#15201c",
+      "accent": "#0e6b57",
+      "secondary": "#6b4a00",
+      "gradient": {
+        "angle": 165,
+        "from": "#d2e1dc",
+        "to": "#aac9c1"
+      },
+      "font": "'Public Sans', sans-serif",
+      "headingFont": "'Syne', sans-serif"
+    },
+    "variantDefaults": {
+      "hero": "one compact title line on the accent field, lede rendered un",
+      "tool": "one white card on the green field: controls in a row, result"
+    },
+    "aestheticDirection": "green ink stamp: a cool grey-green ground, one deep green fi",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.25
+      },
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.5,
+        "distance": 0.5,
+        "ease": "ease-out"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every price here has a birthday.",
+      "lede": "Fifteen agentic coding tools, each with where it runs, what it costs, its free tier and the day that was read."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "title only: one compact h1 on the deep green field, its lede",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one white card: a row of search field, two selects and the p",
+          "mobilePresentation": "cards",
+          "capability": "filter-tool-table"
+        },
+        {
+          "type": "prose",
+          "source": "all-tools",
+          "emphasis": "lead"
+        },
+        {
+          "type": "steps",
+          "variant": "five numbered checks, the number at text size, each with its",
+          "source": "how-to-choose"
+        },
+        {
+          "type": "cards",
+          "variant": "three dated examples, each card opens with its read date as",
+          "source": "why-dates"
+        },
+        {
+          "type": "actions",
+          "variant": "one text link in the tool's own verb back to the table",
+          "source": "closing"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/compare/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title only on the deep green field",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "two selects and one button above four paired lines; the Read",
+            "capability": "compare-two"
+          },
+          {
+            "type": "cards",
+            "variant": "four checks in the order to read them, plain numbered at tex",
+            "source": "what-to-look-at"
+          },
+          {
+            "type": "table",
+            "source": "common-pairs",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "cards",
+            "variant": "two shortlists, each card opens with the developer's situati",
+            "source": "worked-examples"
+          },
+          {
+            "type": "actions",
+            "variant": "one text link in the tool's own verb back to the comparison",
+            "source": "closing"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/prices/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title only on the deep green field",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "the table card preset to the price view: pricing and free ti",
+            "capability": "filter-tool-table"
+          },
+          {
+            "type": "table",
+            "source": "price-table",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "cards",
+            "variant": "six short notes, two columns of three",
+            "source": "what-price-hides"
+          },
+          {
+            "type": "prose",
+            "source": "free-and-open-source"
+          },
+          {
+            "type": "actions",
+            "variant": "one text link back to the price table",
+            "source": "closing"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title only on the deep green field",
+            "emphasis": "lead"
+          },
+          {
+            "type": "form",
+            "variant": "one bordered card: topic select, message field, one primary",
+            "capability": "contact-message",
+            "children": [
+              {
+                "type": "select",
+                "label": "What is this about",
+                "name": "topic",
+                "required": true
+              },
+              {
+                "type": "textarea",
+                "label": "Your message",
+                "name": "message",
+                "placeholder": "Name the tool, the plan and the figure you saw",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "source": "what-to-write"
+          },
+          {
+            "type": "cards",
+            "source": "what-we-cannot-help"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title only, quiet ground",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-is-kept"
+          },
+          {
+            "type": "prose",
+            "source": "what-is-not-collected"
+          },
+          {
+            "type": "prose",
+            "source": "your-rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title only, quiet ground",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-this-site-is"
+          },
+          {
+            "type": "prose",
+            "source": "using-the-site"
+          },
+          {
+            "type": "prose",
+            "source": "liability-and-changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title only, quiet ground",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-set"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-not-set"
+          },
+          {
+            "type": "prose",
+            "source": "managing-cookies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title only: one compact h1 on the deep green field, its lede",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one white card: a row of search field, two selects and the p",
+            "mobilePresentation": "cards",
+            "capability": "filter-tool-table"
+          },
+          {
+            "type": "prose",
+            "source": "all-tools",
+            "emphasis": "lead"
+          },
+          {
+            "type": "steps",
+            "variant": "five numbered checks, the number at text size, each with its",
+            "source": "how-to-choose"
+          },
+          {
+            "type": "cards",
+            "variant": "three dated examples, each card opens with its read date as",
+            "source": "why-dates"
+          },
+          {
+            "type": "actions",
+            "variant": "one text link in the tool's own verb back to the table",
+            "source": "closing"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "filter-tool-table",
+      "title": "Filter the tool table",
+      "summary": "Search, filter and count the fifteen published tool rows by name, where they run and whether they have a free tier.",
+      "operation": "dataset-query",
+      "params": {
+        "source": "price-table",
+        "pageSize": 25,
+        "searchColumns": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "statusFilter": true
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Runs in the browser over the page's own table; nothing is sent.",
+      "inputs": [
+        {
+          "id": "q",
+          "kind": "text",
+          "label": "Tool name",
+          "placeholder": "Type a tool name"
+        },
+        {
+          "id": "runs",
+          "kind": "select",
+          "label": "Where it runs",
+          "options": [
+            {
+              "value": "all",
+              "label": "Anywhere"
+            },
+            {
+              "value": "terminal",
+              "label": "Terminal"
+            },
+            {
+              "value": "editor",
+              "label": "Editor"
+            },
+            {
+              "value": "cloud",
+              "label": "Cloud"
+            },
+            {
+              "value": "desktop",
+              "label": "Desktop"
+            }
+          ]
+        },
+        {
+          "id": "free",
+          "kind": "select",
+          "label": "Free tier",
+          "options": [
+            {
+              "value": "any",
+              "label": "Any"
+            },
+            {
+              "value": "yes",
+              "label": "Free tier only"
+            },
+            {
+              "value": "no",
+              "label": "Paid only"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "Matching tools with where each runs, its pricing, free tier and read date"
+        }
+      ],
+      "states": {
+        "idle": "All fifteen rows shown with the count '15 of 15 tools'.",
+        "working": "Button reads 'Filtering…' for the few milliseconds the filter takes; rows fade a",
+        "success": "Matching rows remain; the count line reads 'N of 15 tools'.",
+        "error": "A failed dataset read shows 'The table could not be read. Reload the page.'",
+        "empty": "No match: 'No tool matches. Clear a filter to see all 15.' with a Clear filters link."
+      },
+      "validation": [
+        {
+          "id": "no-match",
+          "rule": "zero rows match the three inputs",
+          "message": "No tool matches. Clear a filter to see all 15."
+        }
+      ],
+      "limits": {
+        "notes": "Fifteen rows, read 29 December 2026."
+      },
+      "telemetry": [
+        "filter-apply",
+        "task-complete"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "compare-two",
+      "title": "Compare two tools side by side",
+      "jtbd": "Look up two different tools from the fifteen-row dataset by name and print four paired lines: Where it runs, How it charges, Free tier, and the Read date (29 Dec 2026 for all); if both selects name the same tool, show 'Pick two different to",
+      "inputs": [
+        {
+          "id": "tool-a",
+          "kind": "select",
+          "label": "First tool",
+          "required": true,
+          "options": [
+            {
+              "value": "claude-code",
+              "label": "Claude Code"
+            },
+            {
+              "value": "cursor",
+              "label": "Cursor"
+            },
+            {
+              "value": "gemini-cli",
+              "label": "Gemini CLI"
+            },
+            {
+              "value": "codex",
+              "label": "Codex"
+            },
+            {
+              "value": "github-copilot",
+              "label": "GitHub Copilot"
+            },
+            {
+              "value": "cursor-cli",
+              "label": "Cursor CLI"
+            },
+            {
+              "value": "qwen-code",
+              "label": "Qwen Code"
+            },
+            {
+              "value": "opencode",
+              "label": "OpenCode"
+            },
+            {
+              "value": "zed",
+              "label": "Zed"
+            },
+            {
+              "value": "jetbrains-ai",
+              "label": "JetBrains AI"
+            },
+            {
+              "value": "kimi-code",
+              "label": "Kimi Code"
+            },
+            {
+              "value": "zcode",
+              "label": "ZCode"
+            }
+          ]
+        },
+        {
+          "id": "tool-b",
+          "kind": "select",
+          "label": "Second tool",
+          "required": true,
+          "options": [
+            {
+              "value": "claude-code",
+              "label": "Claude Code"
+            },
+            {
+              "value": "cursor",
+              "label": "Cursor"
+            },
+            {
+              "value": "gemini-cli",
+              "label": "Gemini CLI"
+            },
+            {
+              "value": "codex",
+              "label": "Codex"
+            },
+            {
+              "value": "github-copilot",
+              "label": "GitHub Copilot"
+            },
+            {
+              "value": "cursor-cli",
+              "label": "Cursor CLI"
+            },
+            {
+              "value": "qwen-code",
+              "label": "Qwen Code"
+            },
+            {
+              "value": "opencode",
+              "label": "OpenCode"
+            },
+            {
+              "value": "zed",
+              "label": "Zed"
+            },
+            {
+              "value": "jetbrains-ai",
+              "label": "JetBrains AI"
+            },
+            {
+              "value": "kimi-code",
+              "label": "Kimi Code"
+            },
+            {
+              "value": "zcode",
+              "label": "ZCode"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Side-by-side comparison",
+        "description": "Four labelled lines, each with the first tool's value on the left and the second's on the right, followed by a 'Compare these tools now' link to the pair's vendor pages."
+      },
+      "acceptance": [
+        {
+          "id": "terminal-vs-editor",
+          "given": {
+            "tool-a": "claude-code",
+            "tool-b": "cursor"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Terminal"
+            },
+            {
+              "kind": "contains",
+              "value": "Editor"
+            },
+            {
+              "kind": "contains",
+              "value": "Paid subscription"
+            },
+            {
+              "kind": "contains",
+              "value": "Free tier with paid plans"
+            },
+            {
+              "kind": "contains",
+              "value": "29 Dec 2026"
+            }
+          ]
+        },
+        {
+          "id": "kimi-price",
+          "given": {
+            "tool-a": "kimi-code",
+            "tool-b": "claude-code"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "$15 a month"
+            },
+            {
+              "kind": "contains",
+              "value": "No free tier"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Pick two different tools"
+            }
+          ]
+        },
+        {
+          "id": "same-tool",
+          "given": {
+            "tool-a": "cursor",
+            "tool-b": "cursor"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Pick two different tools"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The lookup runs over the page's own fifteen-row dataset in the browser; nothing is sent."
+    },
+    {
+      "id": "contact-message",
+      "title": "Contact form",
+      "jtbd": "Send the visitor's topic and message to the site owner through the site's contact form and show whether it was sent in a status line under the form.",
+      "inputs": [
+        {
+          "id": "topic",
+          "kind": "select",
+          "label": "What is this about",
+          "required": true,
+          "options": [
+            {
+              "value": "price",
+              "label": "A price or limit that looks wrong"
+            },
+            {
+              "value": "missing",
+              "label": "A tool that is missing"
+            },
+            {
+              "value": "privacy",
+              "label": "A privacy request"
+            },
+            {
+              "value": "other",
+              "label": "Something else"
+            }
+          ]
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "placeholder": "Name the tool, the plan and the figure you saw",
+          "required": true,
+          "multiline": true
+        }
+      ],
+      "output": {
+        "label": "Status line",
+        "description": "Under the form: 'Message sent. Thank you.' on success, or 'Your message could not be sent. Try again.' on failure, or 'Write a few words so it can be acted on.' when the message is empty."
+      },
+      "acceptance": [
+        {
+          "id": "send",
+          "given": {
+            "topic": "price",
+            "message": "Claude Code Pro shows $20 on this site but $25 on the vendor page."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Message sent"
+            }
+          ]
+        },
+        {
+          "id": "empty-message",
+          "given": {
+            "topic": "price",
+            "message": ""
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Write a few words"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "server",
+      "privacy": "upload-ephemeral",
+      "privacyNote": "The message goes to the site owner and is kept for them, as the privacy page says; no address or phone number is needed."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "dataset-query"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "d0dd1ea58d4ad3530e95f56a6a9fc06b543b59b07a85aa915ff20ed9a9e11e32",
+  "assetPlan": [
+    {
+      "path": "/images/entities/pair-claude-code-cursor.svg",
+      "subject": "Claude Code vs Cursor",
+      "purpose": "",
+      "alt": "Claude Code vs Cursor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pair-claude-code-cursor",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pair-cursor-cursor-cli.svg",
+      "subject": "Cursor vs Cursor CLI",
+      "purpose": "",
+      "alt": "Cursor vs Cursor CLI",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pair-cursor-cursor-cli",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pair-qwen-code-opencode.svg",
+      "subject": "Qwen Code vs OpenCode",
+      "purpose": "",
+      "alt": "Qwen Code vs OpenCode",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pair-qwen-code-opencode",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pair-claude-code-codex.svg",
+      "subject": "Claude Code vs Codex",
+      "purpose": "",
+      "alt": "Claude Code vs Codex",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pair-claude-code-codex",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pair-cursor-zed.svg",
+      "subject": "Cursor vs Zed",
+      "purpose": "",
+      "alt": "Cursor vs Zed",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pair-cursor-zed",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pair-jetbrains-ai-cursor.svg",
+      "subject": "JetBrains AI vs Cursor",
+      "purpose": "",
+      "alt": "JetBrains AI vs Cursor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pair-jetbrains-ai-cursor",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pair-kimi-code-claude-code.svg",
+      "subject": "Kimi Code vs Claude Code",
+      "purpose": "",
+      "alt": "Kimi Code vs Claude Code",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pair-kimi-code-claude-code",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/devin-pro.svg",
+      "subject": "Devin (Cognition)",
+      "purpose": "",
+      "alt": "Devin (Cognition)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "devin-pro",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#EDF1EE;--surface:#FFFFFF;--surface-alt:#DCE6E0;--text:#15201C;--text-muted:#4A5A54;--accent:#0E6B57;--on-accent:#FFFFFF;--accent-soft:#CFE5DD;--secondary:#6B4A00;--line:#B9C7C0;--radius:8px;--radius-lg:14px;--headingFont:'Syne',sans-serif;--font:'Public Sans',sans-serif}\nbody{font-family:var(--font);color:var(--text);background:var(--background);line-height:1.6;font-variant-numeric:tabular-nums}\nh1,h2,h3{font-family:var(--headingFont);font-weight:700;letter-spacing:-0.01em;text-wrap:balance}\np{text-wrap:pretty}\n.ss-hero{background:var(--accent);color:var(--on-accent)}\n.ss-hero h1{color:var(--on-accent)}\n.ss-tool{background:var(--surface);border-radius:var(--radius-lg);padding:20px;color:var(--text)}\n.ss-tool [data-stamp]{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 10px;font-weight:600}\n.ss-tool [data-count]{color:var(--secondary);font-weight:600}\nbutton.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius);min-height:44px;font-weight:600;transition:background-color .12s}\nbutton.ss-primary:hover{background:#0A5949}\nbutton.ss-primary:active{background:#08473B}\nbutton.ss-primary:focus-visible{outline:3px solid #08473B;outline-offset:2px}\nbutton.ss-primary[aria-disabled=\"true\"]{background:var(--accent);opacity:.55;cursor:not-allowed}\ninput,select,textarea{border:2px solid var(--line);border-radius:var(--radius);background:var(--surface);min-height:44px;color:var(--text)}\ninput:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--accent)}\nselect{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--text) 50%),linear-gradient(135deg,var(--text) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 12px) 55%;background-size:6px 6px;background-repeat:no-repeat}\ntable th{color:var(--text-muted);font-weight:600;text-align:left}\ntable tbody tr:hover{background:var(--surface-alt)}\na{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}\na:hover{color:#08473B}\na:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\ntr[data-leaving]{transition:opacity .12s ease}\n@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "filter-tool-table",
+      "compare-two",
+      "contact-message"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Syne:wght@400;700&display=swap"
+  ],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Tools",
+      "links": [
+        {
+          "label": "All tools",
+          "href": "/"
+        },
+        {
+          "label": "Compare two tools",
+          "href": "/compare/"
+        },
+        {
+          "label": "Prices",
+          "href": "/prices/"
+        }
+      ]
+    },
+    {
+      "title": "This site",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Agentic AI Coding Tool is an independent site run by its owner and is not affiliated with any brand it names. Some outbound links may be affiliate links: we may earn a commission at no cost to you."
+}

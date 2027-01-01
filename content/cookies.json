@@ -1,0 +1,71 @@
+{
+  "title": "Agentic AI Coding Tool Cookie Policy",
+  "description": "Which cookies Agentic AI Coding Tool sets, why the site has no advertising or analytics cookies, and how to remove the one cookie it may store.",
+  "h1": "Agentic AI Coding Tool cookie policy",
+  "heroText": "This site takes no payment, shows no ads and has no accounts, so it sets almost no cookies. This page lists the only cookie it may store and how to remove it. What messages are kept is in the [privacy policy](/privacy/).",
+  "ctas": [
+    {
+      "label": "Ask about cookies",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-set",
+      "title": "Cookies this site sets",
+      "body": "One kind of cookie can be set, and only when you use the control it remembers.",
+      "items": [
+        {
+          "title": "Notice dismissal",
+          "body": "When you close a cookie notice, a small cookie remembers that choice so the notice does not return on every page. It holds no identifier."
+        }
+      ]
+    },
+    {
+      "id": "cookies-not-set",
+      "title": "Cookies this site does not set",
+      "body": "Nothing here tracks you across pages or across other sites.",
+      "items": [
+        {
+          "title": "No advertising cookies",
+          "body": "The site sells no ad space and embeds no advertising, so no advertiser gets a cookie here."
+        },
+        {
+          "title": "No sign-in cookies",
+          "body": "Without accounts there is no session to keep, and no login cookie."
+        },
+        {
+          "title": "Links to vendors",
+          "body": "A link to a tool's own site takes you to that site. From there its cookie policy applies, not this one."
+        }
+      ]
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing cookies",
+      "body": "Your browser controls every cookie on this site.",
+      "items": [
+        {
+          "title": "Removing the cookie",
+          "body": "Delete this site's cookies in your browser settings. The only effect is that the notice may show again."
+        },
+        {
+          "title": "Blocking all cookies",
+          "body": "The site works with cookies blocked in your browser; nothing you read or submit depends on them."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://site.example/cookies/",
+    "name": "Agentic AI Coding Tool cookie policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Agentic AI Coding Tool",
+      "url": "https://site.example/"
+    }
+  }
+}

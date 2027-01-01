@@ -1,0 +1,162 @@
+{
+  "title": "Agentic AI Coding Tool Prices: Plans, Seats & Free Tiers",
+  "description": "See what Claude Code, GitHub Copilot and Devin plans cost, per seat or flat, with their usage limits and free tiers, read from each vendor's own pricing page.",
+  "h1": "Agentic AI Coding Tool prices",
+  "heroText": "This table lists the prices of agentic AI coding tools exactly as their vendors publish them, taken from each vendor's own pricing page on 29 December 2026. It is free to read and needs no sign-up. For everything beyond price, see the [side-by-side comparison](/compare/) or the [full list of tools and free tiers](/).",
+  "ctas": [
+    {
+      "label": "Compare the tools",
+      "href": "/compare/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "price-table",
+      "title": "Plan prices",
+      "body": "Each row is one plan a developer can buy today, with the price the vendor shows and the usage it includes. Where a plan bills per seat, the price is for one person.",
+      "table": {
+        "caption": "Agentic AI coding tool plans and what they cost",
+        "columns": [
+          "Tool",
+          "Plan",
+          "Price",
+          "Billing",
+          "What the price includes"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Devin (Cognition)",
+              "Pro",
+              "$20 a month",
+              "Monthly",
+              "Full model availability, a monthly allowance of agent credits, extra credits for purchase"
+            ],
+            "recordKey": "devin-pro"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "what-price-hides",
+      "title": "What the price hides",
+      "body": "A plan's headline figure answers only the first question. The way a vendor charges decides what you actually pay.",
+      "items": [
+        {
+          "title": "Per seat or one flat fee",
+          "body": "Most plans above are priced per seat, so a team pays once for every member. Devin Teams is the exception: one fee covers the whole team."
+        },
+        {
+          "title": "Usage limits behind a flat price",
+          "body": "A monthly price buys an allowance, not endless work. When it runs out you wait for the next window or pay for more."
+        },
+        {
+          "title": "Room to read your code",
+          "body": "A model's context window is how much code it can hold in one go. Vendors do not price for it directly, yet it shapes what a coding agent can attempt."
+        },
+        {
+          "title": "Connections to your tools",
+          "body": "MCP lets a coding agent reach outside tools and data sources. No plan in the table prices it separately; it comes with the agent."
+        },
+        {
+          "title": "Yearly and monthly differ",
+          "body": "Where a plan offers both, the table shows the two prices side by side. The yearly figure is what you pay each month of that commitment."
+        },
+        {
+          "title": "Where the coding agent runs",
+          "body": "Some run in an IDE, some in the terminal, some in the cloud. A plan that fits your editor may not fit your workflow; the comparison page covers this."
+        }
+      ]
+    },
+    {
+      "id": "free-and-open-source",
+      "title": "Free tiers and open source",
+      "body": "Every tool in the table has a tier that costs $0. Open-source agents work differently: the software is free and you pay the model provider.",
+      "items": [
+        {
+          "title": "Free tiers are for trying",
+          "body": "A $0 plan is built to let you test the agent, not to work on it all week: its allowance is small, and Claude's Free plan leaves out Claude Code entirely."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready to compare?",
+      "body": "The prices are only half of the choice."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I buy a plan on this site?",
+      "answer": "No. Agentic AI Coding Tool sells nothing and takes no payment. Each plan belongs to the vendor that publishes it, and you buy it on that vendor's own site under that vendor's terms."
+    },
+    {
+      "question": "Do the prices include tax?",
+      "answer": "Not always. Anthropic states that its prices exclude applicable tax, and the other vendors may add tax at checkout. Treat the table as the pre-tax price and check the checkout page before you pay."
+    },
+    {
+      "question": "Does a higher price mean a better coding agent?",
+      "answer": "No. Within one vendor, higher plans mainly buy more usage, stronger models and priority access. Between vendors, the difference is fit: your IDE, your codebase and the way you review changes. Use the comparison to judge that."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/prices/",
+        "name": "Agentic AI Coding Tool prices",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#org",
+        "name": "Agentic AI Coding Tool",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Agentic AI Coding Tool",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web browser",
+        "description": "A free table of what agentic AI coding tools cost, per seat or flat, with their usage limits and free tiers.",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I buy a plan on this site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Agentic AI Coding Tool sells nothing and takes no payment. Each plan belongs to the vendor that publishes it, and you buy it on that vendor's own site under that vendor's terms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the prices include tax?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always. Anthropic states that its prices exclude applicable tax, and the other vendors may add tax at checkout. Treat the table as the pre-tax price and check the checkout page before you pay."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a higher price mean a better coding agent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Within one vendor, higher plans mainly buy more usage, stronger models and priority access. Between vendors, the difference is fit: your IDE, your codebase and the way you review changes. Use the comparison to judge that."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
