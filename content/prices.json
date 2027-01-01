@@ -77,7 +77,7 @@
       "items": [
         {
           "title": "Free tiers are for trying",
-          "body": "A $0 plan is built to let you test the agent, not to work on it all week: its allowance is small, and Claude's Free plan leaves out Claude Code entirely."
+          "body": "A free tier is built to let you test the agent, not to work on it all week: the allowance is small, and Claude's Free plan leaves out Claude Code entirely."
         }
       ]
     },
