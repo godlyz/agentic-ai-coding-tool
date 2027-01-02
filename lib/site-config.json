@@ -1266,7 +1266,10 @@
     }
   ],
   "footerNote": "Agentic AI Coding Tool is an independent site run by its owner and is not affiliated with any brand it names. Some outbound links may be affiliate links: we may earn a commission at no cost to you.",
+  "attribution": false,
   "analyticsTags": {
-    "ga4": "G-CBKWR2KYKC"
+    "ga4": "G-CBKWR2KYKC",
+    "clarity": "1025yhxnugm",
+    "gtm": "GTM-NGLZ2F7D"
   }
 }
