@@ -486,7 +486,7 @@ export default function AgenticCodingPage({ config, route, content }: NativeRout
               <ul>
                 {sections.map((s) => (
                   <li key={s.id}>
-                    <a href={`#${s.id}`}>{s.h2}</a>
+                    <a href={`#${s.id}`}>{s.heading}</a>
                   </li>
                 ))}
                 {page.faq?.length ? (
