@@ -193,3 +193,595 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
   .tool-table .ss-scroll { max-height: 34vh; }
   .contact-form textarea { height: 7rem; min-height: 7rem; }
 }
+
+/* ---- /agentic-coding/ guide page (site tokens + layout kit geometry, zero !important) ---- */
+.ac-guide .ac-hero {
+  padding-block: var(--space-m, 1.5rem) var(--space-l, 2rem);
+  border-block-end: 1px solid var(--line);
+}
+.ac-guide .ac-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 var(--space-xs, 0.5rem);
+  font-size: var(--step--1, 0.875rem);
+  color: var(--text-muted);
+}
+.ac-guide .ac-breadcrumb a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.ac-guide .ac-lede {
+  max-width: 68ch;
+  color: var(--text-muted);
+}
+.ac-guide .ac-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs, 0.5rem) var(--space-m, 1.5rem);
+  margin-block-start: var(--space-s, 1rem);
+  font-size: var(--step--1, 0.875rem);
+  color: var(--text-muted);
+}
+.ac-guide .ac-stamp {
+  display: inline-block;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-weight: 700;
+}
+.ac-guide .ac-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-s, 1rem) var(--space-m, 1.5rem);
+  margin-block-start: var(--space-m, 1.5rem);
+}
+.ac-guide .ac-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1.15rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+}
+.ac-guide .ac-btn-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--on-accent);
+}
+.ac-guide .ac-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.ac-guide .ac-btn-secondary:hover {
+  background: var(--accent-soft);
+}
+.ac-guide .ac-btn-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.ac-guide .ac-jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs, 0.5rem) var(--space-m, 1.25rem);
+  margin: var(--space-s, 1rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ac-guide .ac-jump-links li {
+  margin: 0;
+}
+.ac-guide .ac-jump-primary {
+  color: var(--accent);
+  font-weight: 700;
+}
+.ac-guide .ac-jump-secondary {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+.ac-guide .ac-jump-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.ac-guide .ac-layout {
+  padding-block-start: var(--space-m, 1.5rem);
+}
+.ac-guide .ac-article {
+  min-width: 0;
+}
+.ac-guide .ac-section {
+  padding-block-start: var(--space-l, 2rem);
+  margin-block-start: var(--space-l, 2rem);
+  border-block-start: 1px solid var(--line);
+  scroll-margin-top: 5rem;
+}
+.ac-guide .ac-section:first-child {
+  padding-block-start: 0;
+  margin-block-start: 0;
+  border-block-start: 0;
+}
+.ac-guide .ac-section h2 {
+  margin: 0 0 var(--space-s, 1rem);
+  font-size: var(--step-2, 1.65rem);
+  line-height: 1.2;
+}
+.ac-guide .ac-section h3 {
+  margin: var(--space-m, 1.5rem) 0 var(--space-xs, 0.5rem);
+  font-size: var(--step-1, 1.25rem);
+  line-height: 1.3;
+}
+.ac-guide .ac-section p,
+.ac-guide .ac-section ul,
+.ac-guide .ac-section ol {
+  max-width: 72ch;
+}
+.ac-guide .ac-section p {
+  margin: 0 0 var(--space-s, 1rem);
+}
+.ac-guide .ac-section p:last-child {
+  margin-block-end: 0;
+}
+.ac-guide .ac-section code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background: var(--surface-alt);
+  padding: 0.08em 0.32em;
+  border-radius: 4px;
+}
+
+.ac-guide .ac-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-m, 1.5rem);
+  margin: var(--space-m, 1.5rem) 0 0;
+  padding: 0;
+}
+.ac-guide .ac-pillar {
+  border-block-start: 2px solid var(--accent);
+  padding-block-start: var(--space-xs, 0.75rem);
+}
+.ac-guide .ac-pillar dt {
+  font-family: var(--headingFont);
+  font-weight: 700;
+  color: var(--text);
+  margin-block-end: var(--space-2xs, 0.35rem);
+}
+.ac-guide .ac-pillar dd {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  max-width: 72ch;
+}
+
+.ac-guide .ac-figure {
+  margin: var(--space-m, 1.5rem) 0;
+}
+.ac-guide .ac-loop {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-s, 1rem);
+}
+.ac-guide .ac-loop-step {
+  padding: var(--space-s, 1rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-block-start: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.ac-guide .ac-loop-step.ac-loop-check {
+  border-block-start-color: var(--secondary);
+}
+.ac-guide .ac-loop-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs, 0.5rem);
+  margin-block-end: var(--space-xs, 0.5rem);
+}
+.ac-guide .ac-loop-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 4px;
+  padding: 0.1rem 0.4rem;
+}
+.ac-guide .ac-loop-arrow {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+.ac-guide .ac-loop-step h3 {
+  margin: 0 0 var(--space-2xs, 0.35rem);
+  font-size: 1rem;
+}
+.ac-guide .ac-loop-step p {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  max-width: none;
+}
+.ac-guide .ac-loop-return {
+  margin-block-start: var(--space-xs, 0.65rem);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+.ac-guide .ac-figure figcaption {
+  margin-block-start: var(--space-xs, 0.75rem);
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  max-width: 72ch;
+}
+
+.ac-guide .ac-flow-strip {
+  display: grid;
+  gap: var(--space-s, 0.85rem);
+  padding: var(--space-m, 1.25rem);
+  background: var(--surface-alt);
+  border-block: 1px solid var(--line);
+}
+.ac-guide .ac-flow-lane {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs, 0.5rem);
+}
+.ac-guide .ac-flow-tag {
+  min-width: 10.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+}
+.ac-guide .ac-flow-lane-accent .ac-flow-tag {
+  color: var(--accent);
+}
+.ac-guide .ac-flow-nodes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs, 0.5rem);
+}
+.ac-guide .ac-flow-nodes span {
+  padding: 0.25rem 0.65rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.ac-guide .ac-flow-lane-accent .ac-flow-nodes span {
+  border-color: var(--accent);
+}
+.ac-guide .ac-flow-nodes .ac-flow-sep {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.ac-guide .ac-task-brief {
+  margin-block: var(--space-s, 1rem);
+  padding-inline-start: var(--space-s, 1rem);
+  border-inline-start: 3px solid var(--accent);
+}
+.ac-guide .ac-task-brief p {
+  margin-block-end: var(--space-xs, 0.5rem);
+}
+.ac-guide .ac-figure.ac-prompt-figure,
+.ac-guide .ac-diff-block {
+  margin-block: var(--space-s, 1rem) var(--space-m, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+.ac-guide .ac-fig-bar,
+.ac-guide .ac-code-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs, 0.5rem);
+  padding: var(--space-xs, 0.6rem) var(--space-s, 1rem);
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.ac-guide .ac-bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs, 0.5rem);
+}
+.ac-guide .ac-badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+}
+.ac-guide .ac-copy-btn {
+  min-height: 34px;
+  padding: 0.2rem 0.65rem;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--accent);
+  cursor: pointer;
+}
+.ac-guide .ac-copy-btn:hover {
+  background: var(--accent-soft);
+}
+.ac-guide .ac-copy-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.ac-guide .ac-prompt-text {
+  margin: 0;
+  padding: var(--space-s, 1rem);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text);
+  white-space: pre-wrap;
+}
+.ac-guide .ac-trace {
+  margin: var(--space-s, 1rem) 0;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: var(--space-s, 1rem);
+}
+.ac-guide .ac-trace li {
+  margin: 0;
+  max-width: 72ch;
+}
+.ac-guide .ac-trace-obs {
+  color: var(--text-muted);
+}
+.ac-guide .ac-diff-block pre {
+  margin: 0;
+  padding: var(--space-s, 1rem);
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  background: transparent;
+}
+.ac-guide .ac-diff-block pre code {
+  display: block;
+  background: transparent;
+  padding: 0;
+  font-size: inherit;
+}
+.ac-guide .ac-diff-ctx,
+.ac-guide .ac-diff-add,
+.ac-guide .ac-diff-del,
+.ac-guide .ac-diff-hunk {
+  display: block;
+  width: 100%;
+}
+.ac-guide .ac-diff-ctx {
+  color: var(--text-muted);
+}
+.ac-guide .ac-diff-add {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+.ac-guide .ac-diff-del {
+  background: color-mix(in srgb, var(--secondary) 14%, transparent);
+  color: var(--text);
+}
+.ac-guide .ac-diff-hunk {
+  color: var(--accent);
+  font-weight: 700;
+}
+.ac-guide .ac-verify-box {
+  margin-block-start: var(--space-m, 1.5rem);
+  padding-block-start: var(--space-s, 1rem);
+  border-block-start: 2px solid var(--accent);
+}
+.ac-guide .ac-checklist {
+  list-style: disc;
+  margin: var(--space-xs, 0.75rem) 0 0;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: var(--space-xs, 0.65rem);
+}
+.ac-guide .ac-checklist li {
+  margin: 0;
+}
+
+.ac-guide .ac-table-wrap {
+  margin-block: var(--space-m, 1.5rem);
+}
+.ac-guide .ac-table-wrap .ss-scroll > table {
+  width: 100%;
+}
+.ac-guide .ac-table-wrap .ss-scroll > table caption {
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding-block-end: var(--space-xs, 0.6rem);
+}
+.ac-guide .ac-table-wrap .ss-scroll > table th {
+  white-space: nowrap;
+  min-width: 7.5rem;
+}
+.ac-guide .ac-table-wrap .ss-scroll > table td {
+  vertical-align: top;
+}
+
+.ac-guide .ac-billing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-m, 1.5rem);
+  margin-block: var(--space-m, 1.5rem);
+}
+.ac-guide .ac-billing-item {
+  border-block-start: 2px solid var(--line);
+  padding-block-start: var(--space-xs, 0.75rem);
+}
+.ac-guide .ac-billing-item h3 {
+  margin: 0 0 var(--space-2xs, 0.4rem);
+  font-size: 1.05rem;
+}
+.ac-guide .ac-billing-item p {
+  font-size: 0.9375rem;
+  margin: 0 0 var(--space-xs, 0.5rem);
+}
+.ac-guide .ac-watch {
+  color: var(--text-muted);
+}
+
+.ac-guide .ac-live-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-s, 1rem);
+  margin-block: var(--space-m, 1.5rem);
+}
+.ac-guide .ac-live-stat {
+  padding: var(--space-s, 0.9rem) var(--space-s, 1rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.ac-guide .ac-live-stat strong {
+  display: block;
+  font-family: var(--headingFont);
+  font-size: var(--step-2, 1.65rem);
+  line-height: 1.1;
+  color: var(--accent);
+}
+.ac-guide .ac-live-stat span {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+.ac-guide .ac-next-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-m, 1.5rem);
+  margin-block-start: var(--space-m, 1.5rem);
+}
+.ac-guide .ac-next-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: var(--space-s, 1rem) var(--space-m, 1.25rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+}
+.ac-guide .ac-next-card:hover {
+  border-color: var(--accent);
+}
+.ac-guide .ac-next-primary {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.ac-guide .ac-next-card strong {
+  color: var(--accent);
+  font-family: var(--headingFont);
+}
+.ac-guide .ac-next-card span {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+}
+
+.ac-guide .ac-faq-section .ss-faq {
+  max-width: 72ch;
+}
+.ac-guide .ac-bottom-cta {
+  margin-block-start: var(--space-xl, 2.5rem);
+  padding: var(--space-l, 2rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-block-start: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.ac-guide .ac-bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-m, 1.5rem);
+}
+.ac-guide .ac-bottom-inner h2 {
+  margin: 0 0 var(--space-2xs, 0.35rem);
+  font-size: var(--step-2, 1.5rem);
+}
+.ac-guide .ac-bottom-inner p {
+  margin: 0;
+  max-width: 56ch;
+  color: var(--text-muted);
+}
+.ac-guide .ac-bottom-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-s, 1rem);
+}
+
+@media (max-width: 64rem) {
+  .ac-guide .ac-loop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ac-guide .ac-live-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 48rem) {
+  .ac-guide .ac-pillars,
+  .ac-guide .ac-loop,
+  .ac-guide .ac-billing-grid,
+  .ac-guide .ac-next-grid {
+    grid-template-columns: 1fr;
+  }
+  .ac-guide .ac-flow-tag {
+    min-width: 100%;
+  }
+}

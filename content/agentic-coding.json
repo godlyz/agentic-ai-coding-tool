@@ -1,0 +1,227 @@
+{
+  "title": "What Is Agentic Coding? Definition, Example & First Tool",
+  "description": "Learn what agentic coding means in plain English, walk through one real failing-test example step by step, and pick your first AI coding agent from dated prices.",
+  "h1": "What is agentic coding?",
+  "heroText": "Agentic coding hands a coding agent a goal so it plans changes, edits files, runs terminal commands and checks the result. Read one worked failing-test example below, then pick your first tool from the dated 15-agent table.",
+  "checked": "2026-12-29",
+  "keywords": [
+    "agentic coding",
+    "agentic ai coding",
+    "how agentic coding works",
+    "agentic coding example",
+    "agentic coding vs copilot"
+  ],
+  "sections": [
+    {
+      "id": "what-agentic-coding-means",
+      "heading": "What agentic coding means",
+      "paragraphs": [
+        "Traditional AI coding assistants wait for you to type a line and suggest what might come next. Agentic coding flips that relationship: you describe an outcome—such as fixing a failing test or adding an API field—and the software agent reads your repository, edits the relevant files, runs commands and checks whether its own change worked."
+      ],
+      "highlights": [
+        {
+          "label": "Goal in, verified diff out",
+          "detail": "You state the acceptance check (a test command, build or typecheck) instead of hand-editing every line."
+        },
+        {
+          "label": "Direct workspace tools",
+          "detail": "The agent reads files, searches symbols, applies targeted patches and executes shell commands inside your repo."
+        },
+        {
+          "label": "Human review at the boundary",
+          "detail": "You approve risky commands, inspect the final git diff and keep responsibility for what ships."
+        }
+      ]
+    },
+    {
+      "id": "how-an-agent-runs",
+      "heading": "How an agent runs: plan, edit, run, check",
+      "paragraphs": [
+        "Under the hood, most agentic AI coding tools wrap a language model in a local execution loop. Rather than guessing an answer in a single chat bubble, the agent gathers fresh ground truth from your compiler, test runner and filesystem on every pass."
+      ],
+      "diagramSteps": [
+        {
+          "step": "1",
+          "title": "Plan",
+          "detail": "Reads the goal, locates relevant source and test files, and maps out the minimal change."
+        },
+        {
+          "step": "2",
+          "title": "Edit",
+          "detail": "Applies targeted line-level patches across one or more files instead of dumping unlinked snippets."
+        },
+        {
+          "step": "3",
+          "title": "Run",
+          "detail": "Invokes your test suite, linter or build command in a terminal or sandbox to observe real output."
+        },
+        {
+          "step": "4",
+          "title": "Check",
+          "detail": "Inspects exit codes and stack traces, then either loops back to fix errors or hands you a verified diff."
+        }
+      ],
+      "diagramCaption": "An agentic coding loop alternates between model reasoning and local shell or test verification until the check passes or hits a stop rule."
+    },
+    {
+      "id": "agentic-coding-vs-autocomplete",
+      "heading": "Agentic coding vs autocomplete suggestions",
+      "paragraphs": [
+        "People searching for agentic coding vs copilot often run into outdated comparisons. Inline ghost-text completion predicts your next few tokens while you steer every keystroke. An agentic workflow takes a multi-file task, invokes tools on your behalf and closes the loop with real command output."
+      ],
+      "comparison": {
+        "caption": "Key operational differences between inline autocomplete and agentic AI coding",
+        "headers": [
+          "Dimension",
+          "Inline autocomplete",
+          "Agentic AI coding"
+        ],
+        "rows": [
+          {
+            "dimension": "Next-step driver",
+            "autocomplete": "You decide every file, edit and terminal command manually.",
+            "agentic": "The agent chooses which files to read, edits to apply and checks to run."
+          },
+          {
+            "dimension": "Typical task scope",
+            "autocomplete": "Single line, function body or boilerplate block inside the active tab.",
+            "agentic": "Cross-file bug fix, refactor, migration or test-driven feature implementation."
+          },
+          {
+            "dimension": "Feedback signal",
+            "autocomplete": "Your accept or reject keystroke after each suggestion.",
+            "agentic": "Compiler diagnostics, failing stack traces and exit codes from local runs."
+          },
+          {
+            "dimension": "Context gathering",
+            "autocomplete": "Open tabs plus nearby lines indexed automatically by the editor.",
+            "agentic": "Explicit repository search, symbol lookup and full file reads on demand."
+          },
+          {
+            "dimension": "Execution surface",
+            "autocomplete": "IDE inline ghost text",
+            "agentic": "Terminal CLI, IDE agent panel, desktop app or cloud sandbox"
+          }
+        ]
+      }
+    },
+    {
+      "id": "worked-example",
+      "heading": "One task worked end to end: fix a failing test",
+      "paragraphs": [
+        "Here is a concrete agentic coding example: fixing a broken date parser in a small TypeScript project with Vitest. You hand the agent one failing test command and let it inspect, patch and prove the fix."
+      ],
+      "example": {
+        "taskSummary": "Fix parseIsoDate in src/parser.ts so invalid calendar dates such as 2026-02-30 return null instead of rolling over into March.",
+        "inputCode": "// src/parser.ts (before)\nexport function parseIsoDate(raw: string): Date | null {\n  const match = /^(\\d{4})-(\\d{2})-(\\d{2})$/.exec(raw.trim());\n  if (!match) return null;\n  const [, y, m, d] = match.map(Number);\n  return new Date(Date.UTC(y, m - 1, d));\n}",
+        "failingTest": "// tests/parser.test.ts\nexpect(parseIsoDate(\"2026-02-30\")).toBeNull();\n// AssertionError: expected 2026-03-02T00:00:00.000Z to be null",
+        "prompt": "Run `npx vitest run tests/parser.test.ts`, find why invalid calendar dates roll over instead of returning null, fix src/parser.ts without adding dependencies, and re-run the full test suite.",
+        "trace": [
+          {
+            "pass": "Pass 1 · Inspect",
+            "action": "Runs npx vitest run tests/parser.test.ts and reads src/parser.ts plus tests/parser.test.ts.",
+            "observation": "JavaScript Date.UTC(2026, 1, 30) silently overflows to 2026-03-02 instead of rejecting day 30 in February."
+          },
+          {
+            "pass": "Pass 2 · Patch & verify",
+            "action": "Adds a UTC year, month and day round-trip guard in src/parser.ts, then runs npx vitest run and git diff.",
+            "observation": "All 14 tests in 2 test files pass with exit code 0; typecheck reports zero errors."
+          }
+        ],
+        "diff": "--- a/src/parser.ts\n+++ b/src/parser.ts\n@@ -3,6 +3,9 @@ export function parseIsoDate(raw: string): Date | null {\n   const match = /^(\\d{4})-(\\d{2})-(\\d{2})$/.exec(raw.trim());\n   if (!match) return null;\n   const [, y, m, d] = match.map(Number);\n-  return new Date(Date.UTC(y, m - 1, d));\n+  const date = new Date(Date.UTC(y, m - 1, d));\n+  if (date.getUTCFullYear() !== y || date.getUTCMonth() !== m - 1 || date.getUTCDate() !== d) {\n+    return null;\n+  }\n+  return date;\n }",
+        "verification": [
+          {
+            "step": "Inspect the diff",
+            "check": "Review changed lines in your editor to confirm only src/parser.ts was modified."
+          },
+          {
+            "step": "Re-run tests locally",
+            "check": "Execute npx vitest run yourself and verify 14/14 passing with zero skipped assertions."
+          },
+          {
+            "step": "Check edge cases",
+            "check": "Confirm leap day 2024-02-29 parses cleanly while 2026-02-29 and 2026-04-31 return null."
+          }
+        ],
+        "takeaway": "Reproduce this pattern on any repository by giving the agent three things: the exact failing command, the expected behavior, and a passing run reported by the agent as a claim you confirm by running the tests yourself."
+      }
+    },
+    {
+      "id": "what-it-costs",
+      "heading": "What it costs: dated free tiers and paid plans",
+      "paragraphs": [
+        "Now that you know how agentic coding works, the next question is budget: what does running an agent actually cost? Every agent below bills through one of three models rather than charging per line of generated code."
+      ],
+      "billingModels": [
+        {
+          "model": "Usage-based API or token billing",
+          "summary": "You pay directly for input and output tokens consumed—or connect an existing model API key—so light weeks cost pennies while heavy refactors scale with context size.",
+          "watchFor": "Long repository reads and multi-pass retries multiply input tokens fast if you do not cap turn budgets."
+        },
+        {
+          "model": "Monthly agent subscription",
+          "summary": "A flat monthly fee covers a rolling pool of prompts, messages or compute credits across terminal and editor sessions.",
+          "watchFor": "Rate-limit windows reset on rolling five-hour or weekly cycles, so heavy afternoon bursts can throttle mid-task."
+        },
+        {
+          "model": "Editor and seat subscriptions",
+          "summary": "One monthly fee bundles an IDE workspace with tab autocomplete, chat and bundled agent runs.",
+          "watchFor": "Included request quotas and model multipliers shift frequently when vendors restructure plans."
+        }
+      ]
+    },
+    {
+      "id": "pick-your-first-agent",
+      "heading": "Pick your first agent from the live table",
+      "paragraphs": [
+        "Match your daily environment and budget from the dated table below, then test two finalists side by side.",
+        "Click any vendor link in the table to verify current pricing tiers on the provider's own page before subscribing."
+      ],
+      "decisionMatrix": [
+        {
+          "workflow": "Live in the terminal and SSH",
+          "firstFilter": "Filter Where it runs to Terminal and toggle Free tier to Yes first.",
+          "nextStep": "Shortlist two CLI agents and compare model support and rate limits on /compare/."
+        },
+        {
+          "workflow": "Prefer staying inside VS Code or an IDE",
+          "firstFilter": "Filter Where it runs to Editor so diffs stay beside your open tabs.",
+          "nextStep": "Check whether the free tier covers multi-file edits or caps you to autocomplete."
+        },
+        {
+          "workflow": "Want isolated cloud tasks or a desktop app",
+          "firstFilter": "Filter Where it runs to Cloud or Desktop for asynchronous pull-request runs.",
+          "nextStep": "Verify repository permissions and branch isolation before connecting private code."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is agentic coding in simple terms?",
+      "answer": "Agentic coding is a workflow where an AI coding agent takes a goal—such as fixing a failing test—then reads your files, edits code, runs terminal commands and checks test output until the task passes."
+    },
+    {
+      "question": "How does agentic coding work step by step?",
+      "answer": "Most coding agents run a four-step loop: plan by reading relevant files, edit by applying targeted patches, run build or test commands in a shell, and check the real output to either iterate or present a finished diff."
+    },
+    {
+      "question": "What is a real agentic coding example?",
+      "answer": "A concrete agentic coding example is handing an agent a failing Vitest run on an invalid calendar date bug. The agent reads the parser and test files, patches the date validation logic, reruns Vitest until all tests pass, and presents the git diff for your review."
+    },
+    {
+      "question": "How does agentic coding compare to GitHub Copilot?",
+      "answer": "GitHub Copilot became widely known for inline ghost-text autocomplete as you type. Copilot now includes an agent mode too, so the real distinction is execution mode: passive inline completion versus an autonomous plan-edit-run-check loop that executes tests in your workspace."
+    },
+    {
+      "question": "How do I use this site to pick my first coding agent?",
+      "answer": "Start on the home page table to filter all 15 agents by where they run and whether they offer a free tier, open /compare/ to inspect two finalists side by side, and verify live terms on the vendor pricing page linked on each row."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "What is agentic coding?",
+    "description": "Learn what agentic coding means in plain English, walk through one real failing-test example step by step, and pick your first AI coding agent from dated prices."
+  }
+}

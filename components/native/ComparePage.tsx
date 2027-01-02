@@ -23,7 +23,7 @@ export default function ComparePage({ route, content, config }: NativeRouteProps
             {sections}
           </div>
           <p className="site-related-note">
-            Prices moved in 2026: read <a href="/price-changes/">what changed for GitHub Copilot, Cursor and Windsurf</a>, each change dated when it was verified.
+            Prices moved in 2026: read <a href="/price-changes/">what changed for GitHub Copilot, Cursor and Windsurf</a>, each change dated when it was verified. New to the term? Start with <a href="/agentic-coding/">what agentic coding means</a> — one definition and one task worked end to end.
           </p>
           {content.faq?.length ? (
             <section className="ss-section site-faq-section" aria-labelledby="faq-h">

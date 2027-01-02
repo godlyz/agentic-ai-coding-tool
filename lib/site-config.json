@@ -221,12 +221,27 @@
       "navLabel": "Price changes",
       "lastModified": "2027-01-01",
       "canonical": "/price-changes/"
+    },
+    {
+      "path": "/agentic-coding/",
+      "contentKey": "agentic-coding",
+      "role": "guide",
+      "title": "What Is Agentic Coding? Definition, Example & First Tool",
+      "description": "Learn what agentic coding means in plain English, walk through one real failing-test example step by step, and pick your first AI coding agent from dated prices.",
+      "index": true,
+      "navLabel": "What is agentic coding?",
+      "lastModified": "2027-01-01",
+      "canonical": "/agentic-coding/"
     }
   ],
   "nav": [
     {
       "label": "Home",
       "href": "/"
+    },
+    {
+      "label": "What is agentic coding?",
+      "href": "/agentic-coding/"
     },
     {
       "label": "Compare",
@@ -245,6 +260,10 @@
     {
       "label": "Guides",
       "items": [
+        {
+          "label": "What is agentic coding?",
+          "href": "/agentic-coding/"
+        },
         {
           "label": "Prices",
           "href": "/prices/"
@@ -1244,6 +1263,15 @@
       ]
     },
     {
+      "title": "Guides",
+      "links": [
+        {
+          "label": "What is agentic coding?",
+          "href": "/agentic-coding/"
+        }
+      ]
+    },
+    {
       "title": "This site",
       "links": [
         {
@@ -1270,6 +1298,10 @@
   "analyticsTags": {
     "ga4": "G-CBKWR2KYKC",
     "clarity": "1025yhxnugm",
-    "gtm": "GTM-NGLZ2F7D"
+    "gtm": "GTM-NGLZ2F7D",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "agenticaicodingtool.com"
+    }
   }
 }
